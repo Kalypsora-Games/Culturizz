@@ -38,7 +38,13 @@
 ["devine",1,"Je porte un chapeau de paille offert par Shanks et mon corps est élastique. Qui suis-je ?","Monkey D. Luffy",["Portgas D. Ace","Usopp","Buggy"],null],
 ["devine",2,"Archéologue, seule capable de lire les Ponéglyphes, j'ai survécu à Ohara. Qui suis-je ?","Nico Robin",["Nami","Vivi","Boa Hancock"],null],
 ["devine",2,"Cyborg et charpentier, je termine mes phrases par « Super ! ». Qui suis-je ?","Franky",["Usopp","Iceberg","Paulie"],null],
-["devine",3,"Bras droit de Roger, on m'appelle le Roi des ténèbres. Qui suis-je ?","Silvers Rayleigh",["Scopper Gaban","Crocus","Shiki"],null]
+["devine",3,"Bras droit de Roger, on m'appelle le Roi des ténèbres. Qui suis-je ?","Silvers Rayleigh",["Scopper Gaban","Crocus","Shiki"],null],
+["perso",1,"Quel rôle tient Usopp dans l'équipage ?","Tireur d'élite",["Cuisinier","Navigateur","Médecin"],null],
+["perso",1,"Quel rôle tient Chopper dans l'équipage ?","Médecin",["Musicien","Timonier","Archéologue"],null],
+["pouvoirs",2,"Quel fruit du démon a mangé Trafalgar Law ?","L'Ope Ope no Mi",["Le Gomu Gomu no Mi","Le Mero Mero no Mi","Le Yami Yami no Mi"],"Il lui permet de créer une « salle d'opération »."],
+["pouvoirs",2,"Quel fruit du démon Sabo obtient-il après Marineford ?","Le Mera Mera no Mi",["Le Magu Magu no Mi","Le Pika Pika no Mi","Le Gura Gura no Mi"],"C'était le fruit de son frère Ace."],
+["perso",2,"Quel pirate est surnommé « l'Œil de faucon » ?","Dracule Mihawk",["Trafalgar Law","Eustass Kidd","Crocodile"],"C'est le meilleur épéiste du monde."],
+["histoire",2,"Quel membre de l'équipage rejoint les Chapeaux de paille sur l'île de Thriller Bark ?","Brook",["Franky","Jinbe","Nico Robin"],null]
 ]},
 {"id":"nar","name":"Naruto","k":"忍","c1":"#ff8a1f","c2":"#1d2a6b","p":"stripes","qs":[
 ["perso",1,"Quel démon à neuf queues est scellé dans le corps de Naruto ?","Kurama",["Shukaku","Gyûki","Matatabi"],"Kurama est le Kyûbi, le renard à neuf queues."],
@@ -71,7 +77,11 @@
 ["devine",1,"J'ai un Sharingan offert par un ami, je lis des romans coquins et j'arrive toujours en retard. Qui suis-je ?","Kakashi Hatake",["Itachi Uchiha","Obito Uchiha","Jiraiya"],null],
 ["devine",2,"Ninja de Suna, un bijû à une queue vivait en moi et je contrôle le sable. Qui suis-je ?","Gaara",["Kankuro","Temari","Sasori"],null],
 ["devine",2,"Génie paresseux, tout est « galère » pour moi. Qui suis-je ?","Shikamaru Nara",["Chôji Akimichi","Neji Hyûga","Shino Aburame"],null],
-["devine",2,"Ermite des crapauds et auteur de romans, j'ai formé Minato puis Naruto. Qui suis-je ?","Jiraiya",["Orochimaru","Hiruzen Sarutobi","Kakashi Hatake"],null]
+["devine",2,"Ermite des crapauds et auteur de romans, j'ai formé Minato puis Naruto. Qui suis-je ?","Jiraiya",["Orochimaru","Hiruzen Sarutobi","Kakashi Hatake"],null],
+["perso",1,"Quels sont les trois ninjas légendaires (Sannin) ?","Jiraiya, Tsunade et Orochimaru",["Kakashi, Gaï et Asuma","Itachi, Kisame et Deidara","Minato, Kushina et Obito"],null],
+["perso",1,"Quel tic de langage ponctue les phrases de Naruto en VO ?","« Dattebayo »",["« Nya »","« Desu »","« Kora »"],null],
+["perso",2,"De quel clan est issu Neji ?","Hyûga",["Uchiha","Nara","Aburame"],null],
+["histoire",2,"Qui devient la maîtresse de Sakura ?","Tsunade",["Kurenai","Anko","Shizune"],null]
 ]},
 {"id":"db","name":"Dragon Ball","k":"龍","c1":"#ff9a1a","c2":"#1f6fd1","p":"rays","qs":[
 ["perso",1,"Quel est le nom saiyan de Son Goku ?","Kakarot",["Raditz","Bardock","Tarble"],"Bardock est son père et Raditz son grand frère."],
@@ -100,7 +110,11 @@
 ["culture",2,"Quel studio produit l'anime Dragon Ball ?","Toei Animation",["Madhouse","Studio Pierrot","Sunrise"],null],
 ["devine",1,"Prince fier d'une race guerrière, je suis l'éternel rival de Kakarot. Qui suis-je ?","Vegeta",["Nappa","Broly","Freezer"],null],
 ["devine",2,"Rose, joueur et redoutable, j'absorbe mes adversaires et adore les bonbons. Qui suis-je ?","Majin Buu",["Cell","Babidi","Dabra"],null],
-["devine",2,"Venu du futur, j'ai tranché Freezer avec mon épée. Qui suis-je ?","Trunks",["Son Goten","Son Gohan","Pan"],null]
+["devine",2,"Venu du futur, j'ai tranché Freezer avec mon épée. Qui suis-je ?","Trunks",["Son Goten","Son Gohan","Pan"],null],
+["perso",1,"Quelle inventrice a créé la Capsule Corporation avec son père ?","Bulma",["Chichi","Videl","Lunch"],null],
+["perso",2,"Quel savant a créé les cyborgs et Cell ?","Le Docteur Gero",["Le Docteur Myû","Le Professeur Brief","Babidi"],null],
+["pouvoirs",1,"Quelle fusion naît de Goten et Trunks ?","Gotenks",["Vegeto","Gogeta","Kefla"],null],
+["perso",2,"Comment s'appelle l'ange qui entraîne Goku et Vegeta dans Dragon Ball Super ?","Whis",["Vados","Beerus","Zeno"],null]
 ]},
 {"id":"aot","name":"L'Attaque des Titans","k":"巨","c1":"#6b7a3a","c2":"#c9b78a","p":"grid","qs":[
 ["perso",1,"Quel est le nom de famille de Mikasa ?","Ackerman",["Jäger","Arlert","Leonhart"],"Les Ackerman possèdent une force hors norme, comme Livaï."],
@@ -126,7 +140,11 @@
 ["culture",2,"Quel studio a animé la saison finale de L'Attaque des Titans ?","MAPPA",["Wit Studio","Ufotable","Bones"],"Wit Studio s'était chargé des trois premières saisons."],
 ["devine",1,"Je suis le soldat le plus fort de l'humanité et j'ai une passion pour le ménage. Qui suis-je ?","Livaï Ackerman",["Erwin Smith","Mike Zacharias","Jean Kirschtein"],null],
 ["devine",2,"Commandant du Bataillon d'exploration, j'ai mené la charge finale à Shiganshina. Qui suis-je ?","Erwin Smith",["Hansi Zoë","Livaï Ackerman","Keith Shadis"],null],
-["devine",2,"Ami d'enfance d'Eren, je rêve de voir l'océan et je suis un stratège. Qui suis-je ?","Armin Arlert",["Jean Kirschtein","Connie Springer","Marco Bott"],null]
+["devine",2,"Ami d'enfance d'Eren, je rêve de voir l'océan et je suis un stratège. Qui suis-je ?","Armin Arlert",["Jean Kirschtein","Connie Springer","Marco Bott"],null],
+["perso",2,"Qui est le Titan Féminin ?","Annie Leonhart",["Mikasa Ackerman","Ymir","Pieck Finger"],null],
+["perso",2,"Qui est le Titan Cuirassé ?","Reiner Braun",["Bertolt Hoover","Porco Galliard","Zeke Jäger"],null],
+["histoire",3,"De qui tous les pouvoirs des Titans sont-ils issus ?","Ymir Fritz",["Historia Reiss","Karl Fritz","Frieda Reiss"],null],
+["objets",2,"Où faut-il frapper un Titan pour le tuer ?","À la nuque",["Au cœur","Aux yeux","Aux genoux"],null]
 ]},
 {"id":"ds","name":"Demon Slayer","k":"鬼","c1":"#2f8f6b","c2":"#1a1a1a","p":"grid","qs":[
 ["perso",1,"Comment s'appelle la petite sœur de Tanjiro, transformée en démon ?","Nezuko",["Kanao","Shinobu","Mitsuri"],"Nezuko voyage dans une boîte en bois portée par son frère."],
@@ -151,7 +169,11 @@
 ["culture",1,"Quel studio anime Demon Slayer ?","Ufotable",["MAPPA","A-1 Pictures","Kyoto Animation"],null],
 ["culture",2,"Quel est le nom de l'autrice de Demon Slayer ?","Koyoharu Gotôge",["Gege Akutami","Rumiko Takahashi","Naoko Takeuchi"],null],
 ["devine",1,"J'ai une cicatrice sur le front, des boucles d'oreilles hanafuda et un odorat surpuissant. Qui suis-je ?","Tanjiro Kamado",["Inosuke Hashibira","Zenitsu Agatsuma","Giyû Tomioka"],null],
-["devine",2,"Peureux et pleurnichard, je deviens redoutable quand je m'endors. Qui suis-je ?","Zenitsu Agatsuma",["Inosuke Hashibira","Murata","Genya Shinazugawa"],null]
+["devine",2,"Peureux et pleurnichard, je deviens redoutable quand je m'endors. Qui suis-je ?","Zenitsu Agatsuma",["Inosuke Hashibira","Murata","Genya Shinazugawa"],null],
+["perso",2,"Quelle est la Lune supérieure n°1 ?","Kokushibô",["Akaza","Dôma","Hantengu"],null],
+["objets",2,"De quelle couleur est la lame du sabre de Tanjiro ?","Noire",["Bleue","Rouge","Jaune"],null],
+["perso",1,"Quel sens surdéveloppé possède Zenitsu ?","L'ouïe",["L'odorat","Le toucher","La vue"],"Tanjiro a l'odorat, Inosuke le toucher."],
+["histoire",2,"Qui entraîne Tanjiro avant la Sélection finale ?","Sakonji Urokodaki",["Kyôjurô Rengoku","Giyû Tomioka","Jigoro Kuwajima"],null]
 ]},
 {"id":"jjk","name":"Jujutsu Kaisen","k":"呪","c1":"#4b2a8a","c2":"#e0244a","p":"rings","qs":[
 ["perso",1,"Quel Roi des Fléaux habite le corps de Yuji Itadori ?","Ryomen Sukuna",["Mahito","Jogo","Kenjaku"],"Yuji l'a accueilli en avalant l'un de ses doigts."],
@@ -173,7 +195,10 @@
 ["culture",1,"Qui a créé Jujutsu Kaisen ?","Gege Akutami",["Tatsuki Fujimoto","Kôhei Horikoshi","Hajime Isayama"],null],
 ["culture",2,"Quel studio anime Jujutsu Kaisen ?","MAPPA",["Bones","Studio Pierrot","Ufotable"],null],
 ["devine",1,"Je suis l'exorciste le plus fort, mes Six Yeux sont cachés derrière un bandeau. Qui suis-je ?","Satoru Gojo",["Kento Nanami","Suguru Geto","Yuta Okkotsu"],null],
-["devine",2,"Lié à l'esprit maudit de mon amie d'enfance Rika, je suis le héros de Jujutsu Kaisen 0. Qui suis-je ?","Yuta Okkotsu",["Megumi Fushiguro","Toge Inumaki","Hakari Kinji"],null]
+["devine",2,"Lié à l'esprit maudit de mon amie d'enfance Rika, je suis le héros de Jujutsu Kaisen 0. Qui suis-je ?","Yuta Okkotsu",["Megumi Fushiguro","Toge Inumaki","Hakari Kinji"],null],
+["perso",2,"Qui se proclame « meilleur ami » de Yuji après un combat ?","Aoi Todo",["Megumi Fushiguro","Junpei Yoshino","Kento Nanami"],null],
+["perso",2,"Quelle élève est née sans énergie occulte dans le clan Zen'in ?","Maki Zen'in",["Mai Zen'in","Nobara Kugisaki","Momo Nishimiya"],null],
+["pouvoirs",3,"Quelle technique de Gojo naît de la combinaison du Bleu et du Rouge ?","Le Violet",["Le Noir","Le Vide infini","L'Infini"],null]
 ]},
 {"id":"mha","name":"My Hero Academia","k":"英","c1":"#1fa64a","c2":"#e8312d","p":"rays","qs":[
 ["perso",1,"Quel est le nom de héros d'Izuku Midoriya ?","Deku",["Dynamight","Shoto","Lemillion"],"Un surnom moqueur à l'origine, dont il a fait une fierté."],
@@ -193,7 +218,11 @@
 ["culture",2,"Quel studio anime My Hero Academia ?","Bones",["MAPPA","Studio Pierrot","Trigger"],null],
 ["culture",2,"Qui a créé My Hero Academia ?","Kôhei Horikoshi",["Gege Akutami","Yûki Tabata","Masashi Kishimoto"],null],
 ["devine",1,"Ancien héros n°1, mon cri de ralliement est « Je suis là ! ». Qui suis-je ?","All Might",["Endeavor","Hawks","Gran Torino"],null],
-["devine",2,"Tueur de héros, je veux purger la société des faux héros. Qui suis-je ?","Stain",["Dabi","Twice","Mr. Compress"],null]
+["devine",2,"Tueur de héros, je veux purger la société des faux héros. Qui suis-je ?","Stain",["Dabi","Twice","Mr. Compress"],null],
+["perso",2,"Quel est le nom de héroïne de Tsuyu Asui ?","Froppy",["Uravity","Pinky","Creati"],null],
+["perso",2,"Quel héros, numéro 2, a des ailes rouges ?","Hawks",["Endeavor","Best Jeanist","Edgeshot"],null],
+["perso",2,"Quel méchant brûle avec des flammes bleues ?","Dabi",["Shigaraki","Twice","Spinner"],null],
+["pouvoirs",2,"Quel est l'Alter de Tenya Iida ?","Moteur",["Explosion","Durcissement","Perméation"],null]
 ]},
 {"id":"dn","name":"Death Note","k":"死","c1":"#1a1a1a","c2":"#c8102e","p":"stripes","qs":[
 ["perso",2,"Quel est le vrai nom complet de L ?","L Lawliet",["Nate River","Mihael Keehl","Quillsh Wammy"],"Nate River est Near, Mihael Keehl est Mello et Quillsh Wammy est Watari."],
@@ -212,7 +241,10 @@
 ["objets",1,"Quel fruit Ryuk adore-t-il ?","La pomme",["La poire","La fraise","La pêche"],null],
 ["culture",2,"Qui a écrit le scénario de Death Note ?","Tsugumi Ohba",["Hiro Mashima","Tite Kubo","Kôhei Horikoshi"],"Les dessins sont de Takeshi Obata."],
 ["devine",2,"Détective génial, je m'assois accroupi et je dévore des sucreries. Qui suis-je ?","L",["Near","Mello","Light Yagami"],null],
-["devine",1,"Élève modèle, je veux devenir le dieu d'un nouveau monde. Qui suis-je ?","Light Yagami",["L","Teru Mikami","Soichiro Yagami"],null]
+["devine",1,"Élève modèle, je veux devenir le dieu d'un nouveau monde. Qui suis-je ?","Light Yagami",["L","Teru Mikami","Soichiro Yagami"],null],
+["perso",1,"Qui est le père de Light ?","Soichiro Yagami",["Touta Matsuda","Shuichi Aizawa","Watari"],null],
+["perso",2,"Quel rival de Near adore le chocolat ?","Mello",["Matt","Watari","Mikami"],null],
+["perso",1,"Qui est l'assistant fidèle de L ?","Watari",["Near","Matsuda","Rem"],null]
 ]},
 {"id":"fma","name":"Fullmetal Alchemist","k":"錬","c1":"#c0392b","c2":"#d4a24a","p":"rings","qs":[
 ["perso",1,"Quel titre d'alchimiste d'État porte Edward Elric ?","Fullmetal Alchemist",["Flame Alchemist","Strong Arm Alchemist","Crimson Alchemist"],"Le Flame Alchemist, c'est Roy Mustang."],
@@ -230,7 +262,10 @@
 ["univers",2,"De quelle région, ravagée par une guerre, Scar est-il originaire ?","Ishval",["Xerxès","Lior","Resembool"],null],
 ["culture",2,"Qui est l'autrice de Fullmetal Alchemist ?","Hiromu Arakawa",["Rumiko Takahashi","Naoko Takeuchi","Koyoharu Gotôge"],null],
 ["devine",1,"Mon âme est liée à une armure vide par un sceau de sang. Qui suis-je ?","Alphonse Elric",["Edward Elric","Barry le Boucher","Alex Louis Armstrong"],null],
-["devine",2,"Alchimiste de flamme, je rêve de devenir Généralissime. Qui suis-je ?","Roy Mustang",["Maes Hughes","Alex Louis Armstrong","Solf J. Kimblee"],null]
+["devine",2,"Alchimiste de flamme, je rêve de devenir Généralissime. Qui suis-je ?","Roy Mustang",["Maes Hughes","Alex Louis Armstrong","Solf J. Kimblee"],null],
+["perso",2,"Qui fut la maîtresse d'alchimie des frères Elric ?","Izumi Curtis",["Winry Rockbell","Riza Hawkeye","Olivier Armstrong"],null],
+["perso",2,"De quel pays vient le prince Ling Yao ?","Xing",["Amestris","Drachma","Creta"],null],
+["perso",2,"Quelle tireuse d'élite est l'adjointe de Roy Mustang ?","Riza Hawkeye",["Maria Ross","Olivier Armstrong","Winry Rockbell"],null]
 ]},
 {"id":"hxh","name":"Hunter x Hunter","k":"狩","c1":"#2e9e4f","c2":"#f2c230","p":"grid","qs":[
 ["perso",2,"À quelle catégorie de Nen appartient Kirua ?","Transmutation",["Renforcement","Émission","Manipulation"],"Il transforme son aura en électricité. Gon, lui, est un Renforceur."],
@@ -251,7 +286,10 @@
 ["objets",2,"Quel animal sert d'emblème à la Brigade Fantôme ?","Une araignée",["Un scorpion","Un corbeau","Un serpent"],"Une araignée à douze pattes."],
 ["culture",2,"Qui est l'auteur de Hunter x Hunter ?","Yoshihiro Togashi",["Tite Kubo","Hajime Isayama","Kôhei Horikoshi"],"Il a aussi créé Yu Yu Hakusho."],
 ["devine",2,"Dernier survivant de mon clan, mes yeux deviennent écarlates sous la colère. Qui suis-je ?","Kurapika",["Leorio","Hisoka","Illumi"],null],
-["devine",2,"Magicien imprévisible, j'adore les combats contre des adversaires « mûrs ». Qui suis-je ?","Hisoka",["Illumi","Chrollo","Feitan"],null]
+["devine",2,"Magicien imprévisible, j'adore les combats contre des adversaires « mûrs ». Qui suis-je ?","Hisoka",["Illumi","Chrollo","Feitan"],null],
+["perso",2,"Qui est le président de l'Association des Hunters au début ?","Isaac Netero",["Ging Freecss","Pariston Hill","Cheadle Yorkshire"],null],
+["perso",2,"Quel frère aîné de Kirua le contrôle avec des aiguilles ?","Illumi",["Milluki","Kalluto","Silva"],null],
+["pouvoirs",3,"Comment s'appelle la technique de vitesse électrique de Kirua ?","Godspeed",["Jajanken","Chain Jail","Emperor Time"],null]
 ]},
 {"id":"bl","name":"Bleach","k":"魂","c1":"#ff7a1a","c2":"#111111","p":"stripes","qs":[
 ["perso",1,"Comment s'appelle le zanpakutô d'Ichigo Kurosaki ?","Zangetsu",["Senbonzakura","Hyôrinmaru","Benihime"],"Senbonzakura appartient à Byakuya, Hyôrinmaru à Tôshirô."],
@@ -269,7 +307,10 @@
 ["objets",3,"Dans quel objet loge l'âme modifiée Kon la plupart du temps ?","Une peluche de lion",["Une poupée","Un sabre","Une bague"],null],
 ["culture",1,"Qui a créé Bleach ?","Tite Kubo",["Eiichirô Oda","Masashi Kishimoto","Yoshihiro Togashi"],null],
 ["devine",3,"Capitaine de la 11e division, j'adore le combat et je porte des clochettes dans les cheveux. Qui suis-je ?","Kenpachi Zaraki",["Ikkaku Madarame","Yachiru Kusajishi","Shûhei Hisagi"],null],
-["devine",2,"Commerçant au chapeau rayé et ancien capitaine, je cache bien mon jeu. Qui suis-je ?","Kisuke Urahara",["Isshin Kurosaki","Shinji Hirako","Jûshirô Ukitake"],null]
+["devine",2,"Commerçant au chapeau rayé et ancien capitaine, je cache bien mon jeu. Qui suis-je ?","Kisuke Urahara",["Isshin Kurosaki","Shinji Hirako","Jûshirô Ukitake"],null],
+["perso",1,"Quelle Shinigami transmet ses pouvoirs à Ichigo ?","Rukia Kuchiki",["Orihime Inoue","Yoruichi Shihôin","Rangiku Matsumoto"],null],
+["perso",2,"Quel capitaine est le beau-frère de Rukia ?","Byakuya Kuchiki",["Renji Abarai","Tôshirô Hitsugaya","Jûshirô Ukitake"],null],
+["perso",2,"Quel Espada porte le numéro 6 ?","Grimmjow Jaegerjaquez",["Ulquiorra Cifer","Nnoitra Gilga","Szayelaporro Granz"],null]
 ]},
 {"id":"opm","name":"One Punch Man","k":"拳","c1":"#f5c518","c2":"#d7262e","p":"rays","qs":[
 ["perso",2,"Dans quelle classe Saitama est-il placé à son inscription à l'Association des héros ?","Classe C",["Classe S","Classe B","Classe A"],"Un score parfait au physique… mais un examen écrit raté."],
@@ -282,7 +323,10 @@
 ["culture",2,"Quel studio a animé la première saison de One Punch Man ?","Madhouse",["J.C.Staff","Bones","Production I.G"],"La saison 2 a été confiée à J.C.Staff."],
 ["culture",2,"Sous quel pseudonyme l'auteur de One Punch Man publie-t-il ?","ONE",["TWO","ZERO","NEO"],"Il a aussi créé Mob Psycho 100."],
 ["devine",2,"Cyborg disciple de Saitama, je cherche à venger ma famille. Qui suis-je ?","Genos",["Garou","Sonic","Mumen Rider"],null],
-["devine",2,"Ancien disciple de Bang, je chasse les héros pour devenir le monstre ultime. Qui suis-je ?","Garou",["Sonic","Boros","Speed-o'-Sound Sonic"],null]
+["devine",2,"Ancien disciple de Bang, je chasse les héros pour devenir le monstre ultime. Qui suis-je ?","Garou",["Sonic","Boros","Speed-o'-Sound Sonic"],null],
+["perso",2,"Quel âge a Saitama ?","25 ans",["19 ans","30 ans","40 ans"],null],
+["perso",2,"Quel style de combat enseigne Bang ?","Le Poing de l'eau qui brise la roche",["Le Poing du tigre","La Paume de feu","Le Style du serpent"],null],
+["devine",2,"Ninja rapide et arrogant, je me proclame rival de Saitama. Qui suis-je ?","Sonic",["Genos","Garou","Flashy Flash"],null]
 ]},
 {"id":"sxf","name":"Spy x Family","k":"諜","c1":"#e94c89","c2":"#2b6e57","p":"dots","qs":[
 ["perso",1,"Quel est le nom de code de Loid Forger ?","Twilight",["Thorn Princess","Nightfall","Daybreak"],"Thorn Princess (la Princesse Épine), c'est Yor."],
@@ -296,7 +340,10 @@
 ["univers",2,"Quelle école Anya fréquente-t-elle ?","L'académie Eden",["L'académie Westalis","Le lycée Yuei","L'académie Berlint"],null],
 ["univers",2,"Dans quel pays se déroule l'action principale ?","L'Ostania",["Le Westalis","L'Amestris","Le Fiore"],null],
 ["culture",2,"Qui a créé Spy x Family ?","Tatsuya Endô",["Tatsuki Fujimoto","Yûki Tabata","Gege Akutami"],null],
-["devine",1,"Employée de mairie le jour, tueuse à gages surnommée la Princesse Épine la nuit. Qui suis-je ?","Yor Forger",["Fiona Frost","Sylvia Sherwood","Becky Blackbell"],null]
+["devine",1,"Employée de mairie le jour, tueuse à gages surnommée la Princesse Épine la nuit. Qui suis-je ?","Yor Forger",["Fiona Frost","Sylvia Sherwood","Becky Blackbell"],null],
+["perso",2,"Quel métier Loid exerce-t-il comme couverture ?","Psychiatre",["Professeur","Journaliste","Avocat"],null],
+["objets",2,"Quelles armes Yor utilise-t-elle ?","Des stilettos",["Un sabre","Des pistolets","Un fouet"],null],
+["perso",1,"Quel animal la famille Forger adopte-t-elle ?","Un chien",["Un chat","Un hamster","Un perroquet"],"Il s'appelle Bond."]
 ]},
 {"id":"csm","name":"Chainsaw Man","k":"鋸","c1":"#ff6a00","c2":"#1a1a1a","p":"stripes","qs":[
 ["perso",1,"Comment s'appelle le démon-tronçonneuse, compagnon de Denji ?","Pochita",["Meowy","Power","Kobeni"],"Meowy est le chat de Power."],
@@ -308,7 +355,10 @@
 ["pouvoirs",1,"Comment Denji se transforme-t-il ?","En tirant sur le cordon de sa poitrine",["En criant le nom de Pochita","En buvant du sang","En se coupant la main"],null],
 ["culture",1,"Qui est l'auteur de Chainsaw Man ?","Tatsuki Fujimoto",["Gege Akutami","Koyoharu Gotôge","Yûki Tabata"],null],
 ["culture",2,"Quel studio a produit l'anime Chainsaw Man ?","MAPPA",["Ufotable","Bones","Science SARU"],null],
-["devine",2,"Démone du sang, je suis vantarde, menteuse et j'adore mon chat. Qui suis-je ?","Power",["Makima","Reze","Himeno"],null]
+["devine",2,"Démone du sang, je suis vantarde, menteuse et j'adore mon chat. Qui suis-je ?","Power",["Makima","Reze","Himeno"],null],
+["perso",2,"Quels démons Aki Hayakawa utilise-t-il au début ?","Le démon du Renard et le démon de la Malédiction",["Le démon du Sang et le démon de l'Épée","Le démon de l'Ange et le démon du Fusil","Le démon de la Bombe et le démon du Requin"],null],
+["perso",2,"Quelle collègue timide de Denji est terrifiée par tout ?","Kobeni Higashiyama",["Himeno","Makima","Reze"],null],
+["histoire",2,"Où Pochita se trouve-t-il après avoir sauvé Denji ?","Dans son cœur",["Dans son bras","Dans sa tête","Dans son épée"],null]
 ]},
 {"id":"fr","name":"Frieren","k":"魔","c1":"#7fc4c9","c2":"#e8e4f0","p":"dots","qs":[
 ["perso",1,"À quelle race appartient Frieren ?","Elfe",["Démon","Naine","Humaine"],"Elle a vécu plus de mille ans."],
@@ -323,7 +373,10 @@
 ["pouvoirs",2,"Quel objet Aura la Guillotine utilise-t-elle pour soumettre les autres ?","La balance de l'obéissance",["Le miroir des âmes","La couronne du roi","Le sablier rouge"],null],
 ["univers",3,"Quelle destination Frieren cherche-t-elle à atteindre pour parler à Himmel ?","Aureole",["Ende","Granat","Äußerst"],null],
 ["culture",2,"Quel studio anime Frieren ?","Madhouse",["MAPPA","Kyoto Animation","Ufotable"],null],
-["devine",1,"Mage elfe de plus de mille ans, je collectionne les sorts les plus inutiles. Qui suis-je ?","Frieren",["Serie","Flamme","Fern"],null]
+["devine",1,"Mage elfe de plus de mille ans, je collectionne les sorts les plus inutiles. Qui suis-je ?","Frieren",["Serie","Flamme","Fern"],null],
+["perso",2,"À quelle race appartient Eisen ?","Nain",["Elfe","Humain","Démon"],null],
+["histoire",2,"Quel piège Frieren se fait-elle régulièrement avoir ?","Les coffres mimiques",["Les sables mouvants","Les illusions de démons","Les portes piégées"],null],
+["perso",3,"Quelle grande mage fonda l'Association continentale de magie ?","Serie",["Flamme","Aura","Lawine"],null]
 ]},
 {"id":"eva","name":"Neon Genesis Evangelion","k":"使","c1":"#6a3fa0","c2":"#7ed957","p":"grid","qs":[
 ["perso",1,"Qui pilote l'EVA-01 ?","Shinji Ikari",["Asuka Langley","Rei Ayanami","Kaworu Nagisa"],null],
@@ -335,7 +388,11 @@
 ["objets",2,"Dans quel liquide baigne le pilote dans la capsule ?","Le LCL",["Le plasma rouge","L'eau lourde","Le fluide S2"],null],
 ["univers",1,"Quelle ville fortifiée est défendue par les EVA ?","Tokyo-3",["Neo-Tokyo","Tokyo-2","Néo-Kyoto"],null],
 ["univers",2,"Quelle organisation dirige Gendo Ikari ?","La NERV",["La SEELE","La WILLE","La Fondation"],"La SEELE tire les ficelles dans l'ombre."],
-["culture",2,"Qui est le créateur d'Evangelion ?","Hideaki Anno",["Mamoru Oshii","Shinichirô Watanabe","Satoshi Kon"],null]
+["culture",2,"Qui est le créateur d'Evangelion ?","Hideaki Anno",["Mamoru Oshii","Shinichirô Watanabe","Satoshi Kon"],null],
+["perso",1,"Qui pilote l'EVA-00 ?","Rei Ayanami",["Asuka Langley","Shinji Ikari","Mari Makinami"],null],
+["histoire",2,"En quelle année a eu lieu le Second Impact ?","2000",["1999","2015","2010"],null],
+["perso",2,"Qui est la tutrice de Shinji, officier de la NERV ?","Misato Katsuragi",["Ritsuko Akagi","Maya Ibuki","Yui Ikari"],null],
+["culture",2,"Quel studio a produit la série Evangelion ?","Gainax",["Sunrise","Production I.G","Bones"],null]
 ]},
 {"id":"tg","name":"Tokyo Ghoul","k":"喰","c1":"#2b2b2b","c2":"#b3122e","p":"dots","qs":[
 ["perso",1,"Quel étudiant devient mi-humain, mi-goule ?","Ken Kaneki",["Hideyoshi Nagachika","Kotaro Amon","Shuu Tsukiyama"],"Il reçoit les organes de la goule Rize."],
@@ -346,7 +403,10 @@
 ["objets",2,"Comment s'appellent les armes du CCG fabriquées à partir de goules ?","Les quinque",["Les kagune","Les shinai","Les ghoul-blades"],null],
 ["objets",1,"Quelle boisson est la seule que les goules apprécient ?","Le café",["Le thé","Le lait","Le jus de tomate"],null],
 ["univers",2,"Dans quel café travaille Kaneki ?","L'Antique",["Le Leblanc","Le Bebop","Le :re"],null],
-["culture",2,"Qui est l'auteur de Tokyo Ghoul ?","Sui Ishida",["Sui Ishikawa","Kentarô Miura","Hiro Mashima"],null]
+["culture",2,"Qui est l'auteur de Tokyo Ghoul ?","Sui Ishida",["Sui Ishikawa","Kentarô Miura","Hiro Mashima"],null],
+["perso",1,"Quelle serveuse goule travaille avec Kaneki ?","Touka Kirishima",["Rize Kamishiro","Hinami Fueguchi","Eto Yoshimura"],null],
+["objets",2,"Quel accessoire porte Kaneki sur son masque ?","Un cache-œil",["Des cornes","Une bouche cousue","Un bandeau rouge"],null],
+["univers",2,"Comment s'appelle l'organisation qui chasse les goules ?","Le CCG",["L'Aogiri","L'Anteiku","Le Clown"],null]
 ]},
 {"id":"hq","name":"Haikyuu!!","k":"翔","c1":"#ff7b1c","c2":"#121212","p":"stripes","qs":[
 ["perso",2,"À quel poste joue Shoyo Hinata à Karasuno ?","Central",["Passeur","Libéro","Pointu"],"Petit mais doté d'une détente phénoménale."],
@@ -357,7 +417,10 @@
 ["univers",1,"Quel animal représente le lycée Karasuno ?","Le corbeau",["Le chat","L'aigle","Le hibou"],"Nekoma, son rival, est représenté par le chat."],
 ["culture",2,"Qui est l'auteur de Haikyuu!! ?","Haruichi Furudate",["Tadatoshi Fujimaki","Muneyuki Kaneshiro","Takehiko Inoue"],null],
 ["devine",2,"Passeur de génie surnommé « le Roi du terrain ». Qui suis-je ?","Tobio Kageyama",["Tôru Oikawa","Kenma Kozume","Kôshi Sugawara"],null],
-["devine",2,"Passeur de Nekoma, je préfère les jeux vidéo au sport. Qui suis-je ?","Kenma Kozume",["Tetsurô Kuroo","Lev Haiba","Morisuke Yaku"],null]
+["devine",2,"Passeur de Nekoma, je préfère les jeux vidéo au sport. Qui suis-je ?","Kenma Kozume",["Tetsurô Kuroo","Lev Haiba","Morisuke Yaku"],null],
+["perso",2,"Qui est le capitaine de Karasuno ?","Daichi Sawamura",["Asahi Azumane","Kôshi Sugawara","Yû Nishinoya"],null],
+["perso",2,"Quel as de Shiratorizawa est réputé le plus puissant de la préfecture ?","Wakatoshi Ushijima",["Tôru Oikawa","Kôtarô Bokuto","Tetsurô Kuroo"],null],
+["perso",2,"Quel bloqueur de Karasuno porte des lunettes ?","Kei Tsukishima",["Tadashi Yamaguchi","Ennoshita Chikara","Hisashi Kinoshita"],null]
 ]},
 {"id":"sl","name":"Solo Leveling","k":"影","c1":"#1b2a4a","c2":"#6fb7ff","p":"rings","qs":[
 ["perso",1,"Comment s'appelle le héros de Solo Leveling ?","Sung Jin-Woo",["Cha Hae-In","Go Gun-Hee","Yoo Jin-Ho"],null],
@@ -368,7 +431,10 @@
 ["pouvoirs",2,"Quel ordre Jin-Woo prononce-t-il pour relever les ombres ?","« Lève-toi »",["« Obéis »","« Reviens »","« Éveille-toi »"],null],
 ["pouvoirs",3,"Quel titre Jin-Woo finit-il par obtenir ?","Le Monarque des ombres",["Le Roi des démons","Le Monarque des bêtes","Le Souverain du feu"],null],
 ["culture",2,"De quel pays vient l'œuvre d'origine de Solo Leveling ?","Corée du Sud",["Japon","Chine","Taïwan"],"C'est un webtoon, ou manhwa."],
-["culture",2,"Quel studio anime Solo Leveling ?","A-1 Pictures",["MAPPA","Ufotable","Wit Studio"],null]
+["culture",2,"Quel studio anime Solo Leveling ?","A-1 Pictures",["MAPPA","Ufotable","Wit Studio"],null],
+["perso",2,"Quelle fourmi géante devient une ombre redoutable de Jin-Woo ?","Beru",["Igris","Iron","Tank"],null],
+["perso",2,"Quelle chasseuse de rang S fait équipe avec Jin-Woo ?","Cha Hae-In",["Jin-Ah","Lee Joo-Hee","Han Song-Yi"],null],
+["univers",1,"Comment appelle-t-on les passages qui relient les donjons au monde ?","Les portails",["Les failles","Les vortex","Les tours"],null]
 ]},
 {"id":"jojo","name":"JoJo's Bizarre Adventure","k":"奇","c1":"#d72f9a","c2":"#f2c230","p":"rays","qs":[
 ["perso",1,"Quel est le Stand de Jotaro Kujo ?","Star Platinum",["The World","Crazy Diamond","Gold Experience"],null],
@@ -381,7 +447,10 @@
 ["objets",2,"Quel objet transforme Dio en vampire ?","Le masque de pierre",["La flèche","La Pierre rouge d'Aja","Le Saint Corps"],null],
 ["objets",3,"Quel objet fait apparaître un Stand chez la personne qu'il blesse ?","La Flèche",["Le masque de pierre","Le Disque","Le Requiem"],null],
 ["univers",2,"Quelle marque partagent tous les Joestar ?","Une étoile sur la nuque",["Un tatouage de rose","Une cicatrice sur l'œil","Un grain de beauté"],null],
-["culture",1,"Qui est l'auteur de JoJo's Bizarre Adventure ?","Hirohiko Araki",["Akira Toriyama","Kentarô Miura","Tetsuo Hara"],null]
+["culture",1,"Qui est l'auteur de JoJo's Bizarre Adventure ?","Hirohiko Araki",["Akira Toriyama","Kentarô Miura","Tetsuo Hara"],null],
+["perso",2,"Quel est le Stand de Giorno Giovanna ?","Gold Experience",["Sticky Fingers","King Crimson","Star Platinum"],null],
+["histoire",2,"Où se déroule la partie 6, Stone Ocean ?","Dans une prison",["Dans un train","Dans un désert","À Venise"],null],
+["perso",2,"Quelle réplique répète souvent Jotaro ?","« Yare yare daze »",["« Muda muda »","« Ora ora »","« Nigerundayo »"],"« Muda muda », c'est Dio."]
 ]},
 {"id":"pkm","name":"Pokémon","k":"旅","c1":"#ffcb05","c2":"#d62828","p":"rings","qs":[
 ["perso",1,"Quel est le premier Pokémon de Sacha dans l'anime ?","Pikachu",["Salamèche","Bulbizarre","Carapuce"],"Un Pikachu qui refuse obstinément sa Poké Ball."],
@@ -395,7 +464,10 @@
 ["pouvoirs",2,"De quel Pokémon Pikachu est-il l'évolution ?","Pichu",["Raichu","Pachirisu","Togepi"],null],
 ["histoire",2,"Quel Pokémon a été créé génétiquement à partir de Mew ?","Mewtwo",["Deoxys","Genesect","Lugia"],null],
 ["objets",1,"Quel appareil répertorie les Pokémon rencontrés ?","Le Pokédex",["Le Pokématos","La Poké Ball","Le PokéNav"],null],
-["univers",2,"Combien de Pokémon comptait la toute première génération ?","151",["150","100","251"],null]
+["univers",2,"Combien de Pokémon comptait la toute première génération ?","151",["150","100","251"],null],
+["perso",1,"Comment s'appellent les deux membres humains de la Team Rocket ?","Jessie et James",["Pierre et Ondine","Régis et Flora","Max et Aurore"],null],
+["perso",1,"Quel ami de Sacha veut devenir éleveur Pokémon ?","Pierre",["Régis","Paul","Tracey"],null],
+["histoire",2,"Quel Pokémon légendaire Sacha aperçoit-il dès le premier épisode ?","Ho-Oh",["Lugia","Mewtwo","Rayquaza"],null]
 ]},
 {"id":"sm","name":"Sailor Moon","k":"月","c1":"#ff7eb6","c2":"#2a3f8f","p":"dots","qs":[
 ["perso",1,"Quel est le nom civil de Sailor Moon ?","Usagi Tsukino",["Ami Mizuno","Rei Hino","Minako Aino"],"En VF, elle s'appelle Bunny."],
@@ -404,7 +476,10 @@
 ["perso",2,"Quelle guerrière Sailor est Rei Hino ?","Sailor Mars",["Sailor Mercury","Sailor Jupiter","Sailor Venus"],null],
 ["perso",2,"Qui est Chibiusa ?","La fille d'Usagi venue du futur",["Sa petite sœur","Sa cousine","Une princesse ennemie"],null],
 ["objets",2,"Quel cristal possède un pouvoir immense ?","Le Cristal d'argent",["Le Cristal de lune","Le Cristal noir","La Pierre lunaire"],null],
-["culture",2,"Qui est l'autrice de Sailor Moon ?","Naoko Takeuchi",["Rumiko Takahashi","CLAMP","Ai Yazawa"],null]
+["culture",2,"Qui est l'autrice de Sailor Moon ?","Naoko Takeuchi",["Rumiko Takahashi","CLAMP","Ai Yazawa"],null],
+["perso",1,"Quel est le nom civil de Sailor Mercury ?","Ami Mizuno",["Makoto Kino","Rei Hino","Minako Aino"],null],
+["perso",2,"Comment s'appelle le chat blanc de Minako ?","Artemis",["Luna","Diana","Jiji"],null],
+["perso",2,"Quelle princesse Usagi était-elle dans une vie antérieure ?","La princesse Serenity",["La princesse Kaguya","La princesse Mononoké","La princesse Zelda"],null]
 ]},
 {"id":"cb","name":"Cowboy Bebop","k":"星","c1":"#c49a3a","c2":"#1e3a5f","p":"waves","qs":[
 ["perso",2,"Comment s'appelle le chien corgi à bord du Bebop ?","Ein",["Akamaru","Pakkun","Iggy"],"Ein est un « data dog » à l'intelligence exceptionnelle."],
@@ -413,7 +488,10 @@
 ["histoire",1,"Quel est le métier de Spike Spiegel ?","Chasseur de primes",["Pirate de l'espace","Policier","Mercenaire de la Marine"],null],
 ["culture",2,"Qui a composé la musique de Cowboy Bebop ?","Yoko Kanno",["Joe Hisaishi","Hiroyuki Sawano","Kenji Kawai"],"Le générique « Tank! » est devenu culte."],
 ["culture",3,"Quelle phrase conclut chaque épisode ?","« See you space cowboy… »",["« To be continued »","« Bang ! »","« The end »"],null],
-["devine",2,"Chasseur de primes au passé lié au syndicat du Dragon Rouge, je maîtrise le Jeet Kune Do. Qui suis-je ?","Spike Spiegel",["Jet Black","Vicious","Faye Valentine"],null]
+["devine",2,"Chasseur de primes au passé lié au syndicat du Dragon Rouge, je maîtrise le Jeet Kune Do. Qui suis-je ?","Spike Spiegel",["Jet Black","Vicious","Faye Valentine"],null],
+["objets",2,"Comment s'appelle le vaisseau personnel de Spike ?","Le Swordfish II",["Le Hammerhead","Le Red Tail","Le Bebop II"],"Le Hammerhead, c'est celui de Jet."],
+["histoire",2,"En quelle année se déroule Cowboy Bebop ?","2071",["2049","2101","2199"],null],
+["culture",3,"Qui a réalisé Cowboy Bebop ?","Shinichirô Watanabe",["Hideaki Anno","Mamoru Oshii","Satoshi Kon"],null]
 ]},
 {"id":"gh","name":"Studio Ghibli","k":"森","c1":"#3e8e5a","c2":"#8fc8e8","p":"waves","qs":[
 ["perso",2,"Dans Le Voyage de Chihiro, comment s'appelle la sorcière qui dirige les bains ?","Yubaba",["Zeniba","Lin","Kamaji"],"Zeniba est sa sœur jumelle."],
@@ -431,7 +509,10 @@
 ["culture",2,"Quel film de Miyazaki a remporté l'Oscar du meilleur film d'animation en 2024 ?","Le Garçon et le Héron",["Le vent se lève","Ponyo sur la falaise","Le Château ambulant"],null],
 ["culture",2,"Qui compose la musique de la plupart des films de Miyazaki ?","Joe Hisaishi",["Yoko Kanno","Ryûichi Sakamoto","Hiroyuki Sawano"],null],
 ["culture",3,"Qui a réalisé Le Tombeau des lucioles ?","Isao Takahata",["Hayao Miyazaki","Gorô Miyazaki","Hiromasa Yonebayashi"],null],
-["devine",2,"Esprit masqué et silencieux, je dévore tout aux bains et offre de l'or. Qui suis-je ?","Sans-Visage",["Haku","Kamaji","Bô"],null]
+["devine",2,"Esprit masqué et silencieux, je dévore tout aux bains et offre de l'or. Qui suis-je ?","Sans-Visage",["Haku","Kamaji","Bô"],null],
+["perso",2,"Sous quelle forme Haku apparaît-il dans Le Voyage de Chihiro ?","Un dragon blanc",["Un renard","Un loup","Un oiseau"],null],
+["histoire",2,"Que veut devenir Ponyo ?","Une petite fille humaine",["Une sirène","Une sorcière","Un poisson géant"],null],
+["univers",2,"Comment s'appelle le château volant de Pazu et Sheeta ?","Laputa",["Nausicaä","Howl","Ghibli"],null]
 ]},
 {"id":"cg","name":"Code Geass","k":"王","c1":"#6b1f8a","c2":"#d4af37","p":"grid","qs":[
 ["perso",1,"Quel est le vrai nom de famille royal de Lelouch ?","vi Britannia",["Lamperouge","Kururugi","Stadtfeld"],null],
@@ -442,7 +523,10 @@
 ["pouvoirs",1,"Quel pouvoir confère le Geass de Lelouch ?","Donner un ordre absolu",["Arrêter le temps","Lire les pensées","Voir l'avenir"],"Une seule fois par personne."],
 ["objets",1,"Quel est le nom du masque et de l'identité secrète de Lelouch ?","Zéro",["Le Roi noir","Joker","Le Chevalier"],null],
 ["objets",2,"Comment s'appellent les robots de combat de Code Geass ?","Les Knightmare Frames",["Les Gundams","Les EVA","Les Mobile Armors"],null],
-["culture",2,"Quel studio a produit Code Geass ?","Sunrise",["Madhouse","Production I.G","Bones"],null]
+["culture",2,"Quel studio a produit Code Geass ?","Sunrise",["Madhouse","Production I.G","Bones"],null],
+["perso",2,"Quelle pilote rebelle conduit le Guren ?","Kallen Kôzuki",["C.C.","Cornelia","Villetta Nu"],null],
+["perso",1,"Comment s'appelle la petite sœur de Lelouch ?","Nunnally",["Euphemia","Cornelia","Shirley"],null],
+["univers",2,"Comment s'appelle l'armée rebelle créée par Zéro ?","Les Chevaliers noirs",["Les Lances rouges","La Rébellion d'Eleven","L'Ordre de Geass"],null]
 ]},
 {"id":"sg","name":"Steins;Gate","k":"時","c1":"#3b5f3a","c2":"#c7d66d","p":"grid","qs":[
 ["perso",1,"Quel surnom de savant fou se donne Rintarô Okabe ?","Hôôin Kyôma",["Docteur Chaos","El Psy Congroo","Le Professeur"],null],
@@ -451,7 +535,10 @@
 ["histoire",2,"Comment s'appellent les messages envoyés dans le passé ?","Les D-Mails",["Les Time-Mails","Les Lab-Mails","Les SERN-Mails"],null],
 ["histoire",3,"Quelle organisation menace le laboratoire ?","Le SERN",["La NERV","Le CERN noir","La SEELE"],null],
 ["objets",2,"Quel appareil permet d'envoyer des messages dans le passé ?","Le micro-ondes téléphonique",["La DeLorean","Le Divergence Meter","L'IBN 5100"],null],
-["univers",2,"Dans quel quartier de Tokyo se trouve le laboratoire ?","Akihabara",["Shibuya","Shinjuku","Harajuku"],null]
+["univers",2,"Dans quel quartier de Tokyo se trouve le laboratoire ?","Akihabara",["Shibuya","Shinjuku","Harajuku"],null],
+["perso",2,"Quel membre du laboratoire est un hacker de génie ?","Daru (Itaru Hashida)",["Mayuri Shiina","Ruka Urushibara","Faris NyanNyan"],null],
+["perso",3,"Qui est en réalité une voyageuse venue de 2036 ?","Suzuha Amane",["Kurisu Makise","Moeka Kiryû","Mayuri Shiina"],null],
+["culture",2,"Quel studio a animé Steins;Gate ?","White Fox",["Madhouse","Kyoto Animation","Bones"],null]
 ]},
 {"id":"blk","name":"Blue Lock","k":"蹴","c1":"#1748c6","c2":"#e8f0ff","p":"stripes","qs":[
 ["perso",1,"Qui est le héros de Blue Lock ?","Yoichi Isagi",["Rin Itoshi","Seishiro Nagi","Meguru Bachira"],null],
@@ -460,7 +547,10 @@
 ["histoire",1,"Quel est l'objectif de Blue Lock ?","Créer le meilleur attaquant égoïste du monde",["Former un gardien imbattable","Gagner la coupe du lycée","Trouver un capitaine"],null],
 ["histoire",2,"Combien d'attaquants sont convoqués au départ ?","300",["100","50","500"],null],
 ["pouvoirs",2,"Quelle capacité est l'arme principale d'Isagi ?","La vision spatiale",["La vitesse pure","La puissance de frappe","Le jeu de tête"],null],
-["culture",2,"Quel studio anime Blue Lock ?","8bit",["MAPPA","Production I.G","Bones"],null]
+["culture",2,"Quel studio anime Blue Lock ?","8bit",["MAPPA","Production I.G","Bones"],null],
+["perso",2,"Quel joueur paresseux mais génial est un as du contrôle de balle ?","Seishiro Nagi",["Meguru Bachira","Reo Mikage","Rensuke Kunigami"],null],
+["perso",2,"Quel attaquant dit jouer avec « le monstre en lui » ?","Meguru Bachira",["Shôei Barô","Rin Itoshi","Ryûsei Shidô"],null],
+["culture",2,"Qui a écrit le scénario de Blue Lock ?","Muneyuki Kaneshiro",["Yusuke Nomura","Yôichi Takahashi","Haruichi Furudate"],"Les dessins sont de Yusuke Nomura."]
 ]},
 {"id":"bc","name":"Black Clover","k":"書","c1":"#1f1f1f","c2":"#5bd38a","p":"rings","qs":[
 ["perso",1,"Quel est le rêve d'Asta et Yuno ?","Devenir Empereur-Mage",["Devenir chevalier sacré","Devenir roi de Clover","Vaincre tous les démons"],null],
@@ -469,7 +559,10 @@
 ["pouvoirs",1,"Quelle particularité a Asta dans un monde de magie ?","Il n'a aucune magie",["Il maîtrise tous les éléments","Il est immortel","Il lit dans les pensées"],null],
 ["pouvoirs",2,"Combien de feuilles a le grimoire d'Asta ?","5",["3","4","7"],null],
 ["pouvoirs",2,"Quel élément maîtrise Yuno ?","Le vent",["Le feu","La glace","La lumière"],null],
-["culture",2,"Qui est l'auteur de Black Clover ?","Yûki Tabata",["Hiro Mashima","Tatsuya Endô","Kôhei Horikoshi"],null]
+["culture",2,"Qui est l'auteur de Black Clover ?","Yûki Tabata",["Hiro Mashima","Tatsuya Endô","Kôhei Horikoshi"],null],
+["univers",1,"Dans quel royaume se déroule Black Clover ?","Le royaume de Clover",["Le royaume de Fiore","Le royaume de Lugunica","Le royaume d'Amestris"],null],
+["perso",2,"Quel esprit du vent accompagne Yuno ?","Sylph",["Undine","Salamander","Gnome"],null],
+["culture",2,"Quel studio anime Black Clover ?","Studio Pierrot",["MAPPA","Bones","A-1 Pictures"],null]
 ]},
 {"id":"ft","name":"Fairy Tail","k":"妖","c1":"#e8432d","c2":"#2c6fbb","p":"rays","qs":[
 ["perso",1,"Quel type de mage est Natsu Dragneel ?","Chasseur de dragons de feu",["Mage de glace","Mage stellaire","Mage du ciel"],null],
@@ -479,14 +572,20 @@
 ["pouvoirs",2,"De quoi Lucy Heartfilia a-t-elle besoin pour invoquer ses esprits ?","De clés",["De cartes","D'anneaux","De parchemins"],null],
 ["pouvoirs",2,"Quelle magie utilise Grey Fullbuster ?","La création de glace",["La magie de feu","La magie des ombres","La magie de terre"],null],
 ["univers",2,"Dans quelle ville se trouve la guilde Fairy Tail ?","Magnolia",["Crocus","Hargeon","Era"],null],
-["culture",1,"Qui a créé Fairy Tail ?","Hiro Mashima",["Yûki Tabata","Masashi Kishimoto","Tite Kubo"],null]
+["culture",1,"Qui a créé Fairy Tail ?","Hiro Mashima",["Yûki Tabata","Masashi Kishimoto","Tite Kubo"],null],
+["perso",2,"Qui est le maître de la guilde Fairy Tail ?","Makarov Dreyar",["Gildarts Clive","Laxus Dreyar","Mavis Vermillion"],null],
+["univers",2,"Dans quel royaume se trouve Fairy Tail ?","Fiore",["Clover","Alvarez","Ishgar"],null],
+["perso",3,"Quel mage noir immortel est le frère de Natsu ?","Zeref",["Acnologia","Jellal","Gajeel"],null]
 ]},
 {"id":"dst","name":"Dr. Stone","k":"石","c1":"#2c8f5d","c2":"#e9e0c9","p":"grid","qs":[
 ["perso",1,"Qui est le génie scientifique de Dr. Stone ?","Senku Ishigami",["Taiju Ôki","Tsukasa Shishiô","Chrome"],null],
 ["perso",2,"Quel jeune « sorcier » du village devient l'allié de Senku ?","Chrome",["Kohaku","Ginrô","Kinrô"],null],
 ["histoire",1,"Quel phénomène frappe toute l'humanité au début ?","La pétrification",["Une épidémie","Un gel éternel","Un sommeil magique"],null],
 ["objets",2,"De quoi est fait le liquide qui dépétrifie ?","D'acide nitrique et d'alcool",["D'eau salée et de soufre","De sang et de miel","D'huile et de charbon"],null],
-["culture",2,"Quelle expression Senku utilise-t-il pour exprimer sa certitude ?","« Dix milliards de pour cent »",["« Cent pour cent garanti »","« Mille fois oui »","« Infiniment sûr »"],null]
+["culture",2,"Quelle expression Senku utilise-t-il pour exprimer sa certitude ?","« Dix milliards de pour cent »",["« Cent pour cent garanti »","« Mille fois oui »","« Infiniment sûr »"],null],
+["perso",2,"Qui est surnommé « le primate le plus fort du lycée » ?","Tsukasa Shishiô",["Taiju Ôki","Kohaku","Ukyô Saionji"],null],
+["univers",2,"Comment s'appelle le groupe fondé par Senku ?","Le Royaume de la science",["L'Empire de la force","La Tribu de la pierre","Le Clan du feu"],null],
+["culture",2,"Quel dessinateur coréen illustre Dr. Stone ?","Boichi",["Chugong","Yusuke Murata","Takeshi Obata"],null]
 ]},
 {"id":"vs","name":"Vinland Saga","k":"戦","c1":"#5b6e7a","c2":"#c9a96e","p":"waves","qs":[
 ["perso",1,"Qui est le héros de Vinland Saga ?","Thorfinn",["Askeladd","Canute","Thorkell"],null],
@@ -494,14 +593,20 @@
 ["perso",2,"Quel prince devient roi au cours de la série ?","Canute",["Harald","Sven","Olaf"],null],
 ["histoire",2,"Quelle phrase résume le changement de Thorfinn dans la saison 2 ?","« Je n'ai pas d'ennemis »",["« Je n'ai plus d'épée »","« Je suis un guerrier »","« Le Vinland m'attend »"],null],
 ["univers",2,"À quelle région du monde correspond le Vinland ?","L'Amérique du Nord",["L'Islande","La Norvège","Le Groenland"],null],
-["culture",2,"Qui est l'auteur de Vinland Saga ?","Makoto Yukimura",["Kentarô Miura","Hajime Isayama","Takehiko Inoue"],null]
+["culture",2,"Qui est l'auteur de Vinland Saga ?","Makoto Yukimura",["Kentarô Miura","Hajime Isayama","Takehiko Inoue"],null],
+["objets",2,"Quelles armes Thorfinn manie-t-il pendant la saison 1 ?","Deux couteaux",["Une hache","Une épée longue","Un arc"],null],
+["perso",2,"Quel géant combattant a changé de camp et adore se battre ?","Thorkell",["Askeladd","Bjørn","Floki"],null],
+["culture",2,"Quel studio a animé la saison 1 de Vinland Saga ?","Wit Studio",["MAPPA","Production I.G","Madhouse"],"La saison 2 est signée MAPPA."]
 ]},
 {"id":"mob","name":"Mob Psycho 100","k":"超","c1":"#f2e135","c2":"#8f4fd6","p":"rings","qs":[
 ["perso",1,"Quel est le surnom de Shigeo Kageyama ?","Mob",["Shige","Psycho","Kage"],null],
 ["perso",1,"Qui est le maître de Mob, faux médium mais vrai beau parleur ?","Arataka Reigen",["Dimple","Teru Hanazawa","Ritsu Kageyama"],null],
 ["perso",2,"Comment s'appelle l'esprit vert qui suit Mob ?","Dimple",["Ekubo-sama","Shou","Mogami"],null],
 ["pouvoirs",2,"Que se passe-t-il quand les émotions de Mob atteignent 100 % ?","Ses pouvoirs explosent",["Il s'endort","Il perd la mémoire","Il devient invisible"],null],
-["culture",2,"Quel studio a animé Mob Psycho 100 ?","Bones",["Madhouse","MAPPA","Trigger"],null]
+["culture",2,"Quel studio a animé Mob Psycho 100 ?","Bones",["Madhouse","MAPPA","Trigger"],null],
+["perso",2,"Comment s'appelle le petit frère de Mob ?","Ritsu",["Teru","Shô","Dimple"],null],
+["univers",2,"Dans quel club sportif Mob s'inscrit-il ?","Le club d'amélioration du corps",["Le club de karaté","Le club de télépathie","Le club de football"],null],
+["culture",1,"Qui a créé Mob Psycho 100 ?","ONE",["Yusuke Murata","Hiro Mashima","Gege Akutami"],null]
 ]},
 {"id":"sao","name":"Sword Art Online","k":"剣","c1":"#2b3f7a","c2":"#f0a733","p":"grid","qs":[
 ["perso",1,"Quel est le pseudo de Kazuto Kirigaya ?","Kirito",["Klein","Agil","Eugeo"],null],
@@ -509,20 +614,31 @@
 ["histoire",1,"Que se passe-t-il si l'on meurt dans le jeu SAO ?","On meurt dans la réalité",["On recommence au niveau 1","On est banni","On perd son équipement"],null],
 ["histoire",2,"Combien d'étages compte le château flottant d'Aincrad ?","100",["50","75","120"],null],
 ["objets",2,"Quel casque permet de plonger dans le jeu ?","Le NerveGear",["L'AmuSphere","Le Medicuboid","L'Augma"],null],
-["devine",2,"Tireuse d'élite dans Gun Gale Online, je combats mes peurs. Qui suis-je ?","Sinon",["Leafa","Asuna","Silica"],null]
+["devine",2,"Tireuse d'élite dans Gun Gale Online, je combats mes peurs. Qui suis-je ?","Sinon",["Leafa","Asuna","Silica"],null],
+["perso",2,"Quel surnom porte Asuna dans Aincrad ?","« L'Éclair »",["« La Lame noire »","« La Fée bleue »","« La Faucheuse »"],null],
+["perso",2,"Qui est réellement Leafa ?","La sœur de Kirito, Suguha",["Asuna","Sinon","Yui"],null],
+["pouvoirs",2,"Quelle compétence rare permet à Kirito de manier deux épées ?","Le double maniement",["La lame divine","Le pas fantôme","Le bouclier sacré"],null],
+["culture",2,"Qui est l'auteur des romans Sword Art Online ?","Reki Kawahara",["Tappei Nagatsuki","Fuse","Kugane Maruyama"],null]
 ]},
 {"id":"rz","name":"Re:Zero","k":"戻","c1":"#6b8fd6","c2":"#e7e1f7","p":"dots","qs":[
 ["perso",1,"Quel pouvoir possède Subaru Natsuki ?","Revenir dans le temps à sa mort",["Arrêter le temps","Lire dans les pensées","Devenir invisible"],null],
 ["perso",1,"Comment s'appellent les jumelles servantes du manoir ?","Rem et Ram",["Emilia et Beatrice","Felt et Crusch","Frederica et Petra"],null],
 ["perso",2,"Quel esprit félin accompagne Emilia ?","Puck",["Beatrice","Patrasche","Meili"],null],
 ["univers",2,"Quel royaume sert de décor à Re:Zero ?","Lugunica",["Gusteko","Vollachia","Kararagi"],null],
-["culture",2,"Quel studio anime Re:Zero ?","White Fox",["Madhouse","Kyoto Animation","A-1 Pictures"],null]
+["culture",2,"Quel studio anime Re:Zero ?","White Fox",["Madhouse","Kyoto Animation","A-1 Pictures"],null],
+["histoire",1,"Où était Subaru juste avant d'être transporté dans l'autre monde ?","À la sortie d'une supérette",["Dans son lit","À l'école","Dans un train"],null],
+["perso",2,"Quelle sorcière est liée au pouvoir de Subaru ?","Satella",["Echidna","Minerva","Typhon"],null],
+["perso",2,"Qui garde la bibliothèque interdite du manoir ?","Beatrice",["Ram","Frederica","Petra"],null],
+["culture",2,"Qui est l'auteur de Re:Zero ?","Tappei Nagatsuki",["Reki Kawahara","Fuse","Kugane Maruyama"],null]
 ]},
 {"id":"onk","name":"Oshi no Ko","k":"偶","c1":"#ff5fa2","c2":"#5ec8f2","p":"rays","qs":[
 ["perso",1,"Comment s'appelle l'idole mère des jumeaux ?","Ai Hoshino",["Kana Arima","Akane Kurokawa","Mem-Cho"],null],
 ["perso",2,"Qui était Aqua dans sa vie précédente ?","Un médecin, Gorô Amamiya",["Un producteur","Un acteur célèbre","Un policier"],null],
 ["objets",1,"Quel signe distinctif brille dans les yeux d'Ai et de ses enfants ?","Une étoile",["Un cœur","Une lune","Une fleur"],null],
-["culture",2,"Quel duo chante le générique « Idol » ?","YOASOBI",["Ado","LiSA","King Gnu"],null]
+["culture",2,"Quel duo chante le générique « Idol » ?","YOASOBI",["Ado","LiSA","King Gnu"],null],
+["perso",2,"Comment s'appelle le groupe d'idoles d'Ai ?","B-Komachi",["AKB48","μ's","Kessoku Band"],null],
+["perso",2,"Quelle ancienne enfant star rejoint le nouveau B-Komachi ?","Kana Arima",["Akane Kurokawa","Mem-Cho","Frill Shiranui"],null],
+["culture",2,"Qui a écrit le scénario d'Oshi no Ko ?","Aka Akasaka",["Mengo Yokoyari","Tatsuki Fujimoto","Yûki Tabata"],"Il a aussi créé Kaguya-sama."]
 ]},
 {"id":"ss","name":"Les Chevaliers du Zodiaque","k":"聖","c1":"#d4a017","c2":"#1f3d8a","p":"rays","qs":[
 ["perso",1,"Quel chevalier de bronze porte l'armure de Pégase ?","Seiya",["Shiryû","Hyôga","Shun"],null],
@@ -532,20 +648,30 @@
 ["histoire",2,"Combien de chevaliers d'or gardent le Sanctuaire ?","12",["7","10","88"],"Un pour chaque signe du zodiaque."],
 ["pouvoirs",2,"Comment s'appelle la célèbre attaque de Seiya ?","Les Météores de Pégase",["La Colère du Dragon","La Poussière de diamant","Les Ailes du Phénix"],null],
 ["pouvoirs",2,"Quelle énergie intérieure les chevaliers font-ils brûler ?","Le cosmos",["Le chakra","Le ki","Le reiatsu"],null],
-["culture",2,"Qui a créé Saint Seiya ?","Masami Kurumada",["Tetsuo Hara","Gô Nagai","Leiji Matsumoto"],null]
+["culture",2,"Qui a créé Saint Seiya ?","Masami Kurumada",["Tetsuo Hara","Gô Nagai","Leiji Matsumoto"],null],
+["pouvoirs",2,"Quelle attaque glacée utilise Hyôga ?","La Poussière de diamant",["Les Météores de Pégase","La Colère du Dragon","Les Ailes du Phénix"],null],
+["perso",2,"Quelle jeune femme est la réincarnation d'Athéna ?","Saori Kido",["Marine","Shaina","Shunrei"],null],
+["perso",2,"Quel chevalier porte l'armure du Phénix ?","Ikki",["Shun","Hyôga","Jabu"],null],
+["culture",2,"Quel studio a produit l'anime Saint Seiya ?","Toei Animation",["Sunrise","Madhouse","TMS Entertainment"],null]
 ]},
 {"id":"ct","name":"Olive et Tom","k":"球","c1":"#1f8f3a","c2":"#ffffff","p":"stripes","qs":[
 ["perso",1,"Quel est le nom français de Tsubasa Ozora ?","Olivier Atton",["Thomas Price","Mark Landers","Ben Becker"],null],
 ["perso",2,"Quel est le nom français du rival Kojirô Hyûga ?","Mark Landers",["Bruce Harper","Julian Ross","Paul Diamond"],null],
 ["histoire",1,"Quelle phrase résume la philosophie de Tsubasa ?","« Le ballon est mon ami »",["« Je ne perdrai jamais »","« Le but est ma vie »","« Joue pour l'équipe »"],null],
 ["histoire",2,"Dans quel pays Tsubasa part-il jouer après le Japon ?","Le Brésil",["L'Allemagne","L'Italie","L'Angleterre"],null],
-["culture",2,"Qui a créé Captain Tsubasa ?","Yôichi Takahashi",["Masami Kurumada","Takehiko Inoue","Mitsuru Adachi"],null]
+["culture",2,"Qui a créé Captain Tsubasa ?","Yôichi Takahashi",["Masami Kurumada","Takehiko Inoue","Mitsuru Adachi"],null],
+["perso",2,"À quel poste joue Tsubasa ?","Milieu offensif",["Gardien","Défenseur central","Arrière gauche"],null],
+["perso",2,"Qui est le mentor brésilien de Tsubasa ?","Roberto Hongô",["Pelé","Carlos Santana","Kojirô Hyûga"],null],
+["histoire",3,"Dans quel grand club espagnol Tsubasa finit-il par jouer ?","Le FC Barcelone",["Le Real Madrid","L'Atlético Madrid","Valence"],null]
 ]},
 {"id":"dan","name":"Dandadan","k":"怪","c1":"#ff3e6c","c2":"#2ad1c9","p":"dots","qs":[
 ["perso",1,"Quel surnom porte Ken Takakura ?","Okarun",["Takakun","Kenji","Turbo"],null],
 ["perso",1,"À quoi croit Momo Ayase au début ?","Aux fantômes",["Aux extraterrestres","Aux dieux","À rien du tout"],"Okarun, lui, croit aux extraterrestres."],
 ["perso",2,"Quel yôkai vole les « attributs » d'Okarun ?","Mémé Turbo",["Mémé Serpo","La Dame de l'Acrobatie","Le Kappa"],null],
-["culture",2,"Quel studio anime Dandadan ?","Science SARU",["MAPPA","Wit Studio","Trigger"],null]
+["culture",2,"Quel studio anime Dandadan ?","Science SARU",["MAPPA","Wit Studio","Trigger"],null],
+["perso",2,"Quelle médium aide Momo et Okarun ?","Sa grand-mère Seiko",["Sa mère","Sa sœur","Aira Shiratori"],null],
+["culture",2,"Qui est l'auteur de Dandadan ?","Yukinobu Tatsu",["Tatsuki Fujimoto","Gege Akutami","Naoya Matsumoto"],null],
+["histoire",2,"Quels extraterrestres Momo affronte-t-elle au début ?","Les Serpos",["Les Amanto","Les Saiyans","Les Namek"],null]
 ]},
 {"id":"shk","name":"Films de Makoto Shinkai","k":"空","c1":"#4aa3e8","c2":"#ffb36b","p":"waves","qs":[
 ["perso",1,"Dans Your Name, qui échange de corps avec Mitsuha ?","Taki",["Sôta","Hodaka","Tessie"],null],
@@ -554,14 +680,20 @@
 ["pouvoirs",2,"Dans Les Enfants du temps, quel pouvoir a Hina ?","Faire revenir le soleil",["Arrêter la pluie pour toujours","Voler","Remonter le temps"],null],
 ["objets",2,"Dans Suzume, en quel objet Sôta est-il transformé ?","Une chaise",["Une porte","Une clé","Un chat"],null],
 ["culture",2,"Qui a réalisé le film Your Name ?","Makoto Shinkai",["Hayao Miyazaki","Mamoru Hosoda","Satoshi Kon"],null],
-["culture",3,"Quel groupe a composé la musique de Your Name ?","RADWIMPS",["YOASOBI","Aimer","King Gnu"],null]
+["culture",3,"Quel groupe a composé la musique de Your Name ?","RADWIMPS",["YOASOBI","Aimer","King Gnu"],null],
+["objets",2,"Dans Your Name, quel objet tressé relie Taki et Mitsuha ?","Un cordon kumihimo",["Un bracelet de perles","Une écharpe rouge","Une bague"],null],
+["perso",2,"Dans Suzume, comment s'appelle le chat mystérieux ?","Daijin",["Jiji","Luna","Totoro"],null],
+["univers",2,"Dans quelle ville pluvieuse se déroule Les Enfants du temps ?","Tokyo",["Osaka","Kyoto","Sapporo"],null]
 ]},
 {"id":"ygo","name":"Yu-Gi-Oh!","k":"遊","c1":"#7a3fc4","c2":"#f2c230","p":"rings","qs":[
 ["perso",1,"Quelle est la carte fétiche de Seto Kaiba ?","Le Dragon Blanc aux Yeux Bleus",["Le Magicien Sombre","Le Dragon Noir aux Yeux Rouges","Exodia"],null],
 ["perso",1,"Quel monstre est la carte fétiche de Yugi ?","Le Magicien Sombre",["Le Dragon Blanc aux Yeux Bleus","Kuriboh","Slifer"],null],
 ["objets",1,"Quel objet antique Yugi assemble-t-il ?","Le Puzzle du Millénium",["L'Œil du Millénium","L'Anneau du Millénium","La Clé du Millénium"],null],
 ["pouvoirs",2,"Combien de pièces faut-il réunir pour gagner avec Exodia ?","5",["3","4","7"],null],
-["culture",2,"Qui a créé Yu-Gi-Oh! ?","Kazuki Takahashi",["Akira Toriyama","Yoshihiro Togashi","Nobuhiro Watsuki"],null]
+["culture",2,"Qui a créé Yu-Gi-Oh! ?","Kazuki Takahashi",["Akira Toriyama","Yoshihiro Togashi","Nobuhiro Watsuki"],null],
+["perso",2,"Quel monstre est la carte fétiche de Joey Wheeler ?","Le Dragon Noir aux Yeux Rouges",["Le Dragon Blanc aux Yeux Bleus","Le Magicien Sombre","Kuriboh"],null],
+["perso",2,"Qui organise le tournoi du Royaume des Duellistes ?","Maximillion Pegasus",["Seto Kaiba","Bakura","Marik Ishtar"],null],
+["perso",2,"Quel pharaon habite le Puzzle du Millénium ?","Atem",["Akhenaden","Seto","Marik"],null]
 ]},
 {"id":"dc","name":"Détective Conan","k":"探","c1":"#1f4fa8","c2":"#e2342d","p":"grid","qs":[
 ["perso",1,"Qui est réellement Conan Edogawa ?","Shinichi Kudo",["Heiji Hattori","Kaito Kid","Kogoro Mouri"],null],
@@ -570,35 +702,276 @@
 ["histoire",2,"Quelle organisation poursuit Shinichi ?","L'Organisation des hommes en noir",["La Brigade fantôme","L'Akatsuki","La SEELE"],null],
 ["objets",2,"Quel gadget du professeur Agasa permet à Conan d'imiter n'importe quelle voix ?","Le nœud papillon",["La montre","Les chaussures","Les lunettes"],null],
 ["objets",2,"Que tire la montre de Conan ?","Une fléchette anesthésiante",["Un grappin","Un laser","Un signal lumineux"],null],
-["culture",2,"De quels écrivains vient le nom « Conan Edogawa » ?","Arthur Conan Doyle et Edogawa Ranpo",["Conan Doyle et Agatha Christie","Edgar Poe et Ranpo","Maurice Leblanc et Conan Doyle"],null]
+["culture",2,"De quels écrivains vient le nom « Conan Edogawa » ?","Arthur Conan Doyle et Edogawa Ranpo",["Conan Doyle et Agatha Christie","Edgar Poe et Ranpo","Maurice Leblanc et Conan Doyle"],null],
+["perso",2,"Qui est réellement Ai Haibara ?","Shiho Miyano, une ex-membre de l'Organisation",["La sœur de Ran","Une détective d'Osaka","La fille d'Agasa"],null],
+["perso",2,"Quel détective d'Osaka est le rival de Shinichi ?","Heiji Hattori",["Kaito Kid","Subaru Okiya","Tôru Amuro"],null],
+["perso",1,"Quel gentleman cambrioleur défie souvent Conan ?","Kaito Kid",["Arsène Lupin","Heiji Hattori","Gin"],null]
 ]},
 {"id":"ac","name":"Assassination Classroom","k":"教","c1":"#f5d020","c2":"#2f2f8f","p":"dots","qs":[
 ["perso",1,"À quoi ressemble Koro-sensei ?","Une pieuvre jaune",["Un chat géant","Un robot","Un nuage noir"],null],
 ["perso",2,"Quel élève de la classe 3-E est particulièrement doué pour l'assassinat malgré son air doux ?","Nagisa Shiota",["Karma Akabane","Tomohito Sugino","Kaede Kayano"],null],
 ["histoire",1,"Que menace Koro-sensei de faire s'il n'est pas tué avant la fin de l'année ?","Détruire la Terre",["Fermer l'école","Partir sur la Lune","Prendre le contrôle du Japon"],null],
 ["pouvoirs",2,"À quelle vitesse Koro-sensei peut-il voler ?","Mach 20",["Mach 2","Mach 5","Mach 100"],null],
-["culture",2,"Qui est l'auteur d'Assassination Classroom ?","Yûsei Matsui",["Kaiu Shirai","Gege Akutami","Tatsuya Endô"],null]
+["culture",2,"Qui est l'auteur d'Assassination Classroom ?","Yûsei Matsui",["Kaiu Shirai","Gege Akutami","Tatsuya Endô"],null],
+["perso",2,"Quel élève brillant et provocateur est le rival de Nagisa ?","Karma Akabane",["Tomohito Sugino","Hiroto Maehara","Ryûnosuke Chiba"],null],
+["histoire",2,"Quelle part de la Lune Koro-sensei a-t-il détruite ?","70 %",["10 %","50 %","100 %"],null],
+["perso",2,"Quel agent du gouvernement enseigne le sport à la classe 3-E ?","Tadaomi Karasuma",["Gakuhô Asano","Takaoka","Shiro"],null]
 ]},
 {"id":"tr","name":"Tokyo Revengers","k":"暴","c1":"#1a1a1a","c2":"#e8c84a","p":"stripes","qs":[
 ["perso",1,"Qui est le héros de Tokyo Revengers ?","Takemichi Hanagaki",["Manjirô Sano","Ken Ryûguji","Tetta Kisaki"],null],
 ["perso",2,"Quel est le surnom du chef du Tokyo Manji ?","Mikey",["Draken","Baji","Smiley"],null],
 ["pouvoirs",2,"Comment Takemichi voyage-t-il dans le passé ?","En serrant la main de Naoto",["En dormant","En mourant","En touchant un vieux téléphone"],null],
 ["histoire",2,"De combien d'années Takemichi remonte-t-il dans le passé ?","12 ans",["5 ans","10 ans","20 ans"],null],
-["culture",2,"Qui est l'auteur de Tokyo Revengers ?","Ken Wakui",["Hiroshi Takahashi","Muneyuki Kaneshiro","Tatsuki Fujimoto"],null]
+["culture",2,"Qui est l'auteur de Tokyo Revengers ?","Ken Wakui",["Hiroshi Takahashi","Muneyuki Kaneshiro","Tatsuki Fujimoto"],null],
+["perso",2,"Quel est le surnom de Ken Ryûguji ?","Draken",["Mikey","Baji","Mitsuya"],null],
+["perso",1,"Qui est la petite amie de Takemichi ?","Hinata Tachibana",["Emma Sano","Yuzuha Shiba","Senju Kawaragi"],null],
+["perso",2,"Quel manipulateur est l'ennemi principal de Takemichi ?","Tetta Kisaki",["Hanma Shûji","Kazutora Hanemiya","Izana Kurokawa"],null]
 ]},
 {"id":"tpn","name":"The Promised Neverland","k":"逃","c1":"#2f5d3a","c2":"#f2efe5","p":"grid","qs":[
 ["perso",1,"Comment s'appelle l'héroïne de The Promised Neverland ?","Emma",["Isabella","Krone","Gilda"],null],
 ["perso",2,"Comment les enfants appellent-ils Isabella ?","Maman",["Sœur","Madame","Directrice"],null],
 ["histoire",1,"Quel terrible secret cache l'orphelinat ?","Les enfants servent de nourriture aux démons",["Ils sont des clones","Ils sont des robots","Ils sont morts"],null],
 ["univers",2,"Comment s'appelle l'orphelinat ?","Grace Field House",["Glory Bell","Goldy Pond","Lambda 7214"],null],
-["culture",3,"Qui a écrit le scénario de The Promised Neverland ?","Kaiu Shirai",["Posuka Demizu","Yûsei Matsui","Sui Ishida"],"Les dessins sont de Posuka Demizu."]
+["culture",3,"Qui a écrit le scénario de The Promised Neverland ?","Kaiu Shirai",["Posuka Demizu","Yûsei Matsui","Sui Ishida"],"Les dessins sont de Posuka Demizu."],
+["perso",2,"Quels sont les deux meilleurs amis d'Emma ?","Norman et Ray",["Don et Gilda","Phil et Conny","Nat et Anna"],null],
+["histoire",2,"Où les enfants portent-ils leur numéro de série ?","Sur le cou",["Sur la main","Sur le front","Sur le bras"],null],
+["histoire",3,"Que fait Emma pour se débarrasser de son traceur ?","Elle se coupe une partie de l'oreille",["Elle le brûle","Elle l'avale","Elle le donne à Ray"],null]
 ]},
 {"id":"bk","name":"Berserk","k":"蝕","c1":"#3a0f0f","c2":"#a8a8a8","p":"stripes","qs":[
 ["perso",1,"Comment s'appelle le héros de Berserk ?","Guts",["Griffith","Casca","Judeau"],null],
 ["perso",2,"Qui dirige la Troupe du Faucon ?","Griffith",["Guts","Zodd","Pippin"],null],
 ["objets",2,"Comment s'appelle l'immense épée de Guts ?","La Dragon Slayer",["L'Excalibur noire","La Faucheuse","La Lame du Faucon"],null],
 ["objets",3,"Quel objet en forme d'œuf permet d'invoquer la God Hand ?","Un Béhélit",["Une Gemme noire","Un Cristal rouge","Une Relique"],null],
-["culture",2,"Qui est l'auteur de Berserk ?","Kentarô Miura",["Hirohiko Araki","Tetsuo Hara","Hajime Isayama"],null]
+["culture",2,"Qui est l'auteur de Berserk ?","Kentarô Miura",["Hirohiko Araki","Tetsuo Hara","Hajime Isayama"],null],
+["perso",2,"Quelle combattante de la Troupe du Faucon est proche de Guts ?","Casca",["Farnese","Schierke","Charlotte"],null],
+["histoire",2,"Comment s'appelle le terrible sacrifice qui détruit la Troupe du Faucon ?","L'Éclipse",["Le Jugement","La Moisson","Le Crépuscule"],null],
+["objets",2,"Quelle arme cache le bras artificiel de Guts ?","Un canon",["Une lame rétractable","Un bouclier","Une chaîne"],null]
+]},
+{"id":"gin","name":"Gintama","k":"銀","c1":"#c9ced6","c2":"#2d4a8a","p":"waves","qs":[
+["perso",1,"Quel est le métier de Gintoki Sakata ?","Homme à tout faire",["Samouraï de la Shinsengumi","Marchand de sabres","Ninja"],null],
+["objets",2,"Quelle inscription porte le sabre de bois de Gintoki ?","Lac Tôya",["Yorozuya","Shirayasha","Edo"],null],
+["univers",1,"Qui a envahi le Japon dans Gintama ?","Des extraterrestres, les Amanto",["Des démons","Des robots","Des pirates"],null],
+["perso",2,"Quel condiment Hijikata met-il sur tout ?","De la mayonnaise",["Du wasabi","Du ketchup","Du miso"],null],
+["perso",2,"À quel clan d'extraterrestres guerriers appartient Kagura ?","Les Yato",["Les Amanto","Les Saiyans","Les Quincy"],null],
+["perso",1,"Comment s'appelle le chien géant de Kagura ?","Sadaharu",["Pochita","Akamaru","Ein"],null],
+["perso",2,"Quel samouraï à lunettes travaille avec Gintoki ?","Shinpachi Shimura",["Kotarô Katsura","Sôgo Okita","Isao Kondô"],null],
+["culture",2,"Qui a créé Gintama ?","Hideaki Sorachi",["Tite Kubo","Yûsei Matsui","Hiro Mashima"],null],
+["devine",2,"Samouraï flemmard aux cheveux argentés, j'adore le lait à la fraise. Qui suis-je ?","Gintoki Sakata",["Shinpachi Shimura","Toshirô Hijikata","Kotarô Katsura"],null]
+]},
+{"id":"yyh","name":"Yu Yu Hakusho","k":"霊","c1":"#2f7d4f","c2":"#f0c419","p":"rings","qs":[
+["histoire",1,"Comment Yusuke Urameshi meurt-il au début ?","En sauvant un enfant d'une voiture",["Dans un combat de rue","En tombant d'un toit","Empoisonné par un démon"],null],
+["pouvoirs",1,"Quelle attaque Yusuke tire-t-il de son index ?","Le Rei Gun",["Le Rasengan","Le Kamehameha","Le Getsuga Tenshô"],null],
+["perso",2,"Quel démon renard combat avec un fouet de rose ?","Kurama",["Hiei","Yomi","Karasu"],null],
+["perso",2,"Qui possède le Jagan, un troisième œil ?","Hiei",["Kurama","Kuwabara","Sensui"],null],
+["perso",2,"Quelle vieille maîtresse entraîne Yusuke ?","Genkai",["Botan","Keiko","Yukina"],null],
+["histoire",2,"Dans quel tournoi l'équipe affronte-t-elle les frères Toguro ?","Le Tournoi des ténèbres",["Le Tournoi céleste","Le Tournoi des esprits","Le Grand Tournoi démoniaque"],null],
+["pouvoirs",2,"Quelle arme Kuwabara crée-t-il avec son énergie ?","Une épée spirituelle",["Un arc de lumière","Un bouclier","Une lance de glace"],null],
+["culture",2,"Qui a créé Yu Yu Hakusho ?","Yoshihiro Togashi",["Masami Kurumada","Akira Toriyama","Tite Kubo"],"Il créera ensuite Hunter x Hunter."]
+]},
+{"id":"iny","name":"Inuyasha","k":"犬","c1":"#b3202a","c2":"#f2f2f2","p":"rings","qs":[
+["histoire",1,"Comment Kagome arrive-t-elle à l'époque féodale ?","En tombant dans un puits",["Par un miroir","En s'endormant","Par une porte du temple"],null],
+["perso",1,"Inuyasha est mi-humain et mi-quoi ?","Démon-chien",["Démon-renard","Démon-loup","Démon-chat"],null],
+["objets",2,"Comment s'appelle le sabre d'Inuyasha ?","Tessaiga",["Tenseiga","Bakusaiga","Zangetsu"],null],
+["objets",1,"Quel joyau aux pouvoirs immenses vole en éclats ?","La perle de Shikon",["Le Cristal d'argent","La pierre philosophale","Le Puzzle du Millénium"],null],
+["perso",2,"Qui est le demi-frère d'Inuyasha ?","Sesshômaru",["Naraku","Kôga","Miroku"],null],
+["pouvoirs",2,"Que cache la main droite du moine Miroku ?","Un trou d'air qui aspire tout",["Un œil démoniaque","Un sceau de feu","Une griffe empoisonnée"],null],
+["perso",2,"Quel ordre de Kagome plaque Inuyasha au sol ?","« Osuwari ! »",["« Kaze no Kizu ! »","« Sankon Tessô ! »","« Hiraikotsu ! »"],null],
+["perso",2,"Quel démon est le grand ennemi d'Inuyasha ?","Naraku",["Sesshômaru","Kôga","Muzan"],null],
+["culture",1,"Qui a créé Inuyasha ?","Rumiko Takahashi",["Naoko Takeuchi","CLAMP","Akira Toriyama"],null]
+]},
+{"id":"se","name":"Soul Eater","k":"鎌","c1":"#1d1d1d","c2":"#f2d41c","p":"stripes","qs":[
+["perso",1,"En quelle arme Soul Eater se transforme-t-il ?","Une faux",["Une épée","Un pistolet","Une lance"],null],
+["perso",1,"Qui manie Soul Eater ?","Maka Albarn",["Tsubaki","Liz Thompson","Crona"],null],
+["perso",2,"Quel élève est obsédé par la symétrie ?","Death the Kid",["Black Star","Soul Eater","Ox Ford"],null],
+["histoire",2,"Combien d'âmes faut-il récolter, plus celle d'une sorcière, pour créer une faux de la Mort ?","99",["100","50","666"],null],
+["univers",2,"Comment s'appelle l'école des Manieurs et des Armes ?","Shibusen",["Yuei","Hogwarts","Kunugigaoka"],null],
+["perso",2,"Quel élève bruyant se proclame plus grand que les dieux ?","Black Star",["Death the Kid","Soul Eater","Kilik"],null],
+["culture",2,"Qui a créé Soul Eater ?","Atsushi Ôkubo",["Hiro Mashima","Tite Kubo","Yûki Tabata"],"Il a aussi créé Fire Force."]
+]},
+{"id":"ff","name":"Fire Force","k":"炎","c1":"#e85a1c","c2":"#1d1d1d","p":"rays","qs":[
+["perso",1,"Comment s'appelle le héros de Fire Force ?","Shinra Kusakabe",["Arthur Boyle","Akitaru Ôbi","Benimaru Shinmon"],null],
+["pouvoirs",2,"D'où Shinra fait-il jaillir ses flammes ?","De ses pieds",["De ses mains","De sa bouche","De ses yeux"],null],
+["perso",2,"Quel surnom les autres donnent-ils à Shinra à cause de son sourire nerveux ?","Le Démon",["Le Chevalier","L'Ange","Le Spectre"],null],
+["univers",1,"Comment appelle-t-on les humains transformés en torches vivantes ?","Les Infernaux",["Les Goules","Les Fléaux","Les Hollows"],null],
+["univers",2,"Dans quelle brigade Shinra est-il affecté ?","La 8e brigade",["La 1re brigade","La 5e brigade","La 3e brigade"],null],
+["perso",2,"Quel camarade se prend pour un chevalier ?","Arthur Boyle",["Takeru Noto","Vulcan Joseph","Shô Kusakabe"],null],
+["culture",2,"Qui a créé Fire Force ?","Atsushi Ôkubo",["Koyoharu Gotôge","Kôhei Horikoshi","Hiro Mashima"],null]
+]},
+{"id":"akira","name":"Akira","k":"鉄","c1":"#d7261e","c2":"#111111","p":"grid","qs":[
+["univers",1,"Dans quelle ville se déroule Akira ?","Néo-Tokyo",["Tokyo-3","Néo-Kyoto","Night City"],null],
+["objets",1,"Quel véhicule culte conduit Kaneda ?","Une moto rouge",["Une voiture noire","Un robot géant","Un hoverboard"],null],
+["perso",2,"Quel ami de Kaneda développe des pouvoirs psychiques incontrôlables ?","Tetsuo",["Akira","Yamagata","Kei"],null],
+["culture",2,"Qui a réalisé le film Akira ?","Katsuhiro Ôtomo",["Hayao Miyazaki","Mamoru Oshii","Satoshi Kon"],null],
+["culture",2,"En quelle année le film Akira est-il sorti ?","1988",["1979","1995","2001"],null],
+["histoire",3,"En quelle année se déroule l'histoire d'Akira ?","2019",["2049","2071","2000"],null]
+]},
+{"id":"gits","name":"Ghost in the Shell","k":"攻","c1":"#2a6f8f","c2":"#9fe7ff","p":"grid","qs":[
+["perso",1,"Qui dirige les opérations de terrain de la Section 9 ?","Le Major Motoko Kusanagi",["Batou","Togusa","Aramaki"],null],
+["perso",2,"Quel colosse aux yeux artificiels fait équipe avec le Major ?","Batou",["Togusa","Ishikawa","Saito"],null],
+["univers",2,"Comment s'appelle l'unité antiterroriste du Major ?","La Section 9",["La NERV","Le CCG","La Section 4"],null],
+["culture",2,"Qui a réalisé le film Ghost in the Shell de 1995 ?","Mamoru Oshii",["Katsuhiro Ôtomo","Hideaki Anno","Satoshi Kon"],null],
+["culture",2,"Qui est l'auteur du manga Ghost in the Shell ?","Masamune Shirow",["Katsuhiro Ôtomo","Yukito Kishiro","Tsutomu Nihei"],null],
+["objets",2,"Comment s'appellent les petits chars pensants de Stand Alone Complex ?","Les Tachikoma",["Les Knightmare","Les EVA","Les Gundam"],null]
+]},
+{"id":"ttgl","name":"Gurren Lagann","k":"螺","c1":"#e8312d","c2":"#1f5fd6","p":"rays","qs":[
+["perso",1,"Quel jeune creuseur trouve le petit mecha Lagann ?","Simon",["Kamina","Viral","Rossiu"],null],
+["perso",1,"Quel grand frère de cœur porte des lunettes triangulaires ?","Kamina",["Simon","Viral","Leeron"],null],
+["perso",2,"Quelle tireuse d'élite rejoint Simon et Kamina ?","Yoko",["Nia","Kiyal","Darry"],null],
+["objets",2,"Quel objet de Simon sert de clé pour activer Lagann ?","Une petite foreuse",["Un pendentif","Une clé dorée","Un cristal"],null],
+["pouvoirs",2,"Quelle énergie alimente les Gunmen de Simon ?","L'énergie spirale",["Le cosmos","Le chakra","L'AT Field"],null],
+["culture",2,"Quel studio a produit Gurren Lagann ?","Gainax",["Trigger","Sunrise","Bones"],"Une partie de l'équipe fondera ensuite le studio Trigger."]
+]},
+{"id":"klk","name":"Kill la Kill","k":"斬","c1":"#d7191c","c2":"#1a1a1a","p":"stripes","qs":[
+["perso",1,"Qui est l'héroïne de Kill la Kill ?","Ryûko Matoi",["Satsuki Kiryûin","Mako Mankanshoku","Nui Harime"],null],
+["objets",2,"Quelle arme Ryûko manie-t-elle ?","La moitié d'une paire de ciseaux géante",["Un sabre courbe","Une faux","Une lance"],null],
+["objets",2,"Comment s'appelle l'uniforme vivant de Ryûko ?","Senketsu",["Junketsu","Kamui","Goku"],null],
+["perso",2,"Qui dirige l'académie Honnôji d'une main de fer ?","Satsuki Kiryûin",["Ragyô Kiryûin","Nui Harime","Mako Mankanshoku"],null],
+["culture",2,"Quel studio a produit Kill la Kill ?","Trigger",["Gainax","Bones","Kyoto Animation"],null]
+]},
+{"id":"cpe","name":"Cyberpunk: Edgerunners","k":"電","c1":"#f3e600","c2":"#ff2a6d","p":"grid","qs":[
+["univers",1,"Dans quelle ville se déroule Cyberpunk: Edgerunners ?","Night City",["Néo-Tokyo","Tokyo-3","Mega-City One"],null],
+["perso",1,"Comment s'appelle le héros ?","David Martinez",["Adam Smasher","Maine","Johnny Silverhand"],null],
+["objets",2,"Quel implant permet à David de se déplacer à une vitesse fulgurante ?","Le Sandevistan",["Le Kiroshi","Le Mantis","Le Gorilla Arm"],null],
+["perso",2,"Quelle netrunneuse rêve d'aller sur la Lune ?","Lucy",["Rebecca","Kiwi","Dorio"],null],
+["culture",2,"Quel studio a animé Cyberpunk: Edgerunners ?","Trigger",["MAPPA","Production I.G","Bones"],"D'après le jeu de CD Projekt Red."]
+]},
+{"id":"mia","name":"Made in Abyss","k":"淵","c1":"#2f6d8f","c2":"#e8c66a","p":"rings","qs":[
+["perso",1,"Quelle orpheline rêve de descendre au fond de l'Abysse ?","Riko",["Nanachi","Prushka","Lyza"],null],
+["perso",1,"Qu'est réellement Reg, le compagnon de Riko ?","Un robot",["Un démon","Un elfe","Un fantôme"],null],
+["histoire",2,"Que subit-on en remontant dans l'Abysse ?","La malédiction de l'Abysse",["Le gel éternel","La perte de mémoire","La pétrification"],null],
+["perso",2,"Quelle créature duveteuse soigne Reg et rejoint le groupe ?","Nanachi",["Mitty","Meinya","Faputa"],null],
+["objets",3,"Quelle couleur de sifflet porte la mère de Riko, Lyza ?","Blanc",["Rouge","Noir","Bleu"],"Le sifflet blanc est le rang suprême des explorateurs."],
+["univers",2,"Comment s'appelle la ville bâtie au bord de l'Abysse ?","Orth",["Belchero","Ilblu","Netherworld"],null]
+]},
+{"id":"kono","name":"KonoSuba","k":"爆","c1":"#3b8fe0","c2":"#f2c230","p":"dots","qs":[
+["perso",1,"Quelle déesse Kazuma emmène-t-il dans l'autre monde ?","Aqua",["Eris","Wiz","Yunyun"],null],
+["pouvoirs",1,"Quel seul sort Megumin accepte-t-elle de lancer ?","L'explosion",["La boule de feu","La téléportation","La guérison"],null],
+["perso",2,"Quelle croisée adore prendre les coups ?","Darkness",["Megumin","Wiz","Iris"],null],
+["histoire",2,"Comment Kazuma meurt-il vraiment au début ?","De peur, en croyant être percuté par un camion",["Renversé par un camion","Frappé par la foudre","Dans un incendie"],null],
+["perso",2,"Quel est le nom de famille de Kazuma ?","Satô",["Suzuki","Tanaka","Yamada"],null]
+]},
+{"id":"mt","name":"Mushoku Tensei","k":"転","c1":"#4a8f3a","c2":"#e8d9a8","p":"waves","qs":[
+["perso",1,"En qui l'homme de 34 ans se réincarne-t-il ?","Rudeus Greyrat",["Paul Greyrat","Orsted","Zenith Greyrat"],null],
+["perso",2,"Quelle mage démone est la première professeure de Rudeus ?","Roxy Migurdia",["Eris Boreas Greyrat","Sylphiette","Ghislaine"],null],
+["perso",2,"Quelle amie d'enfance aux cheveux verts est surnommée Sylphie ?","Sylphiette",["Eris","Norn","Aisha"],null],
+["histoire",2,"Quel événement disperse Rudeus et Eris à l'autre bout du monde ?","La catastrophe de téléportation",["La guerre des démons","L'éruption du volcan","L'invasion des dragons"],null],
+["culture",2,"Quel studio a animé Mushoku Tensei ?","Studio Bind",["White Fox","8bit","Madhouse"],null]
+]},
+{"id":"slime","name":"Moi, quand je me réincarne en Slime","k":"粘","c1":"#4fa8e0","c2":"#f2f2f2","p":"dots","qs":[
+["perso",1,"Quel nom prend le héros réincarné en slime ?","Rimuru Tempest",["Veldora Tempest","Benimaru","Diablo"],null],
+["perso",2,"Quel dragon de la tempête devient l'ami de Rimuru ?","Veldora",["Milim","Guy Crimson","Ramiris"],null],
+["pouvoirs",2,"Quelle compétence permet à Rimuru d'absorber ce qu'il touche ?","Prédateur",["Grand Sage","Voleur","Glouton"],null],
+["perso",2,"Quelle démone seigneur aux couettes roses devient l'amie de Rimuru ?","Milim Nava",["Shion","Shuna","Ramiris"],null],
+["culture",2,"Quel studio anime Moi, quand je me réincarne en Slime ?","8bit",["White Fox","Madhouse","Bones"],null]
+]},
+{"id":"ovl","name":"Overlord","k":"骨","c1":"#3a2a5a","c2":"#d4af37","p":"grid","qs":[
+["perso",1,"Quel nom prend Momonga dans le nouveau monde ?","Ainz Ooal Gown",["Demiurge","Pandora's Actor","Touch Me"],null],
+["univers",2,"Comment s'appelle la forteresse d'Ainz ?","Le Grand Tombeau de Nazarick",["Le Château d'Aincrad","La Tour Céleste","Le Palais de Carne"],null],
+["univers",2,"Dans quel jeu vidéo Momonga jouait-il avant d'être piégé ?","YGGDRASIL",["Sword Art Online","Greed Island","ALfheim Online"],null],
+["perso",2,"Quelle gardienne des étages est éperdument amoureuse d'Ainz ?","Albedo",["Shalltear","Aura","Narberal"],null],
+["culture",2,"Quel studio anime Overlord ?","Madhouse",["Bones","Wit Studio","8bit"],null]
+]},
+{"id":"sd","name":"Slam Dunk","k":"籠","c1":"#d7261e","c2":"#f2f2f2","p":"stripes","qs":[
+["perso",1,"Qui est le héros de Slam Dunk ?","Hanamichi Sakuragi",["Kaede Rukawa","Takenori Akagi","Ryôta Miyagi"],null],
+["univers",1,"Dans quel lycée joue Sakuragi ?","Shôhoku",["Ryônan","Kainan","Sannô"],null],
+["perso",2,"Qui est le grand rival de Sakuragi dans son équipe ?","Kaede Rukawa",["Hisashi Mitsui","Ryôta Miyagi","Akira Sendô"],null],
+["histoire",1,"Pourquoi Sakuragi se met-il au basket ?","Pour plaire à Haruko",["Pour son père","Pour une bourse","Pour battre Rukawa"],null],
+["culture",2,"Qui a créé Slam Dunk ?","Takehiko Inoue",["Tadatoshi Fujimaki","Haruichi Furudate","Mitsuru Adachi"],null],
+["culture",3,"Quel joueur est au centre du film The First Slam Dunk (2022) ?","Ryôta Miyagi",["Hanamichi Sakuragi","Kaede Rukawa","Hisashi Mitsui"],null]
+]},
+{"id":"knb","name":"Kuroko's Basketball","k":"幻","c1":"#3b7dd8","c2":"#f2f2f2","p":"stripes","qs":[
+["perso",1,"Quel joueur quasi invisible est surnommé le « sixième homme fantôme » ?","Tetsuya Kuroko",["Taiga Kagami","Ryôta Kise","Daiki Aomine"],null],
+["univers",1,"Dans quel lycée jouent Kuroko et Kagami ?","Seirin",["Tôô","Kaijô","Rakuzan"],null],
+["univers",2,"Comment appelle-t-on les cinq prodiges du collège Teikô ?","La Génération des Miracles",["Les Cinq Rois","Les Rois sans couronne","La Garde impériale"],null],
+["perso",2,"Qui est le capitaine de la Génération des Miracles ?","Seijûrô Akashi",["Shintarô Midorima","Daiki Aomine","Atsushi Murasakibara"],null],
+["culture",2,"Qui a créé Kuroko's Basketball ?","Tadatoshi Fujimaki",["Takehiko Inoue","Haruichi Furudate","Muneyuki Kaneshiro"],null]
+]},
+{"id":"ylia","name":"Your Lie in April","k":"奏","c1":"#ff9cb5","c2":"#4a8fd6","p":"waves","qs":[
+["perso",1,"De quel instrument joue Kôsei Arima ?","Du piano",["Du violon","De la guitare","Du violoncelle"],null],
+["perso",1,"De quel instrument joue Kaori Miyazono ?","Du violon",["Du piano","De la flûte","De la harpe"],null],
+["histoire",2,"Quel problème empêche Kôsei de jouer au début ?","Il n'entend plus les notes de son piano",["Il s'est cassé la main","Il a perdu la vue","Il a vendu son piano"],null],
+["culture",2,"Quel studio a animé Your Lie in April ?","A-1 Pictures",["Kyoto Animation","Madhouse","CloverWorks"],null],
+["perso",2,"Quelle amie d'enfance de Kôsei joue au softball ?","Tsubaki Sawabe",["Kaori Miyazono","Emi Igawa","Nagi Aiza"],null]
+]},
+{"id":"veg","name":"Violet Evergarden","k":"紫","c1":"#6f5cc2","c2":"#e8d9a8","p":"waves","qs":[
+["perso",1,"Quel métier Violet exerce-t-elle ?","Poupée de souvenirs automatiques, qui écrit des lettres",["Infirmière","Soldat","Professeure"],null],
+["objets",2,"Qu'ont de particulier les bras de Violet ?","Ce sont des prothèses mécaniques",["Ils sont tatoués","Ils sont invisibles","Ils sont en or"],null],
+["perso",2,"Quel major Violet cherche-t-elle à comprendre et à retrouver ?","Gilbert Bougainvillea",["Claudia Hodgins","Dietfried Bougainvillea","Benedict Blue"],null],
+["histoire",2,"Quels mots Violet cherche-t-elle à comprendre ?","« Je t'aime »",["« Adieu »","« Merci »","« Pardon »"],null],
+["culture",2,"Quel studio a produit Violet Evergarden ?","Kyoto Animation",["Ufotable","Production I.G","A-1 Pictures"],null]
+]},
+{"id":"asv","name":"A Silent Voice","k":"声","c1":"#7fc4e8","c2":"#f2f2f2","p":"dots","qs":[
+["perso",1,"Quel handicap a Shôko Nishimiya ?","Elle est sourde",["Elle est aveugle","Elle ne peut pas marcher","Elle est muette de naissance"],null],
+["perso",1,"Qui harcelait Shôko à l'école primaire ?","Shôya Ishida",["Tomohiro Nagatsuka","Naoka Ueno","Satoshi Mashiba"],null],
+["histoire",2,"Quelle langue Shôya apprend-il pour parler avec Shôko ?","La langue des signes",["L'anglais","Le braille","Le morse"],null],
+["culture",2,"Qui a réalisé le film A Silent Voice ?","Naoko Yamada",["Makoto Shinkai","Mamoru Hosoda","Hayao Miyazaki"],null],
+["culture",2,"Quel studio a produit A Silent Voice ?","Kyoto Animation",["Ufotable","CoMix Wave Films","Studio Ghibli"],null],
+["culture",3,"Qui est l'autrice du manga A Silent Voice ?","Yoshitoki Ôima",["Naoko Yamada","Rumiko Takahashi","Naoko Takeuchi"],null]
+]},
+{"id":"trg","name":"Trigun","k":"銃","c1":"#d7261e","c2":"#f2c230","p":"rays","qs":[
+["perso",1,"Quel pistolero est surnommé le « Typhon humanoïde » ?","Vash the Stampede",["Nicholas D. Wolfwood","Knives","Legato"],null],
+["histoire",2,"À combien s'élève la prime sur la tête de Vash ?","60 milliards de double-dollars",["1 million de double-dollars","500 millions de berrys","10 milliards de woolongs"],null],
+["objets",2,"Quelle arme géante en forme de croix porte Wolfwood ?","La Punisher",["La Dragon Slayer","Le Lancelot","Le Zanpakutô"],null],
+["perso",2,"Comment s'appelle le frère jumeau ennemi de Vash ?","Knives",["Legato","Wolfwood","Monev"],null],
+["culture",2,"Qui a créé Trigun ?","Yasuhiro Nightow",["Katsuhiro Ôtomo","Tsutomu Nihei","Hiroya Oku"],null]
+]},
+{"id":"rk","name":"Kenshin le vagabond","k":"流","c1":"#c0392b","c2":"#e8d9a8","p":"waves","qs":[
+["perso",1,"Quel ancien assassin jure de ne plus jamais tuer ?","Kenshin Himura",["Hajime Saitô","Makoto Shishio","Sanosuke Sagara"],null],
+["objets",2,"Quelle particularité a le sabre de Kenshin ?","Sa lame est à l'envers",["Il est en bois","Il est invisible","Il est brisé"],null],
+["perso",2,"Quel surnom terrifiant Kenshin portait-il pendant la guerre ?","Battôsai l'assassin",["L'Éclair noir","Le Démon blanc","Le Typhon humanoïde"],null],
+["perso",2,"Quelle cicatrice marque la joue de Kenshin ?","Une cicatrice en forme de croix",["Une cicatrice en forme d'étoile","Une brûlure","Un tatouage"],null],
+["histoire",2,"À quelle époque se déroule Kenshin le vagabond ?","Au début de l'ère Meiji",["À l'époque Sengoku","Pendant la Seconde Guerre mondiale","De nos jours"],null],
+["culture",2,"Qui a créé Kenshin le vagabond ?","Nobuhiro Watsuki",["Takehiko Inoue","Masami Kurumada","Yoshihiro Togashi"],null]
+]},
+{"id":"ch","name":"Nicky Larson (City Hunter)","k":"街","c1":"#2a2a2a","c2":"#e8312d","p":"grid","qs":[
+["perso",1,"Quel est le nom japonais de Nicky Larson ?","Ryô Saeba",["Hideyuki Makimura","Umibôzu","Kenshirô"],null],
+["objets",1,"Quelle arme Laura, Kaori en VO, utilise-t-elle contre son partenaire ?","Une massue géante",["Un éventail","Une poêle","Un fouet"],null],
+["histoire",2,"Quel message faut-il écrire à la gare de Shinjuku pour contacter City Hunter ?","XYZ",["SOS","ABC","CH"],null],
+["culture",2,"Qui a créé City Hunter ?","Tsukasa Hôjô",["Rumiko Takahashi","Tetsuo Hara","Gô Nagai"],null],
+["univers",1,"Dans quel quartier de Tokyo opère City Hunter ?","Shinjuku",["Shibuya","Akihabara","Ginza"],null]
+]},
+{"id":"hnk","name":"Ken le Survivant","k":"北","c1":"#5a3a1a","c2":"#e8c66a","p":"rays","qs":[
+["perso",1,"Quel héros porte sept cicatrices sur la poitrine ?","Kenshirô",["Raoh","Toki","Shin"],null],
+["objets",2,"Que dessinent les cicatrices de Kenshirô ?","La Grande Ourse",["Une croix","Un dragon","Une étoile à cinq branches"],null],
+["perso",2,"Qui est le frère aîné et rival de Kenshirô ?","Raoh",["Toki","Jagi","Souther"],null],
+["histoire",1,"Quelle célèbre phrase Kenshirô lance-t-il à ses ennemis ?","« Tu es déjà mort »",["« Je suis là »","« Plus Ultra »","« Ora ora »"],null],
+["culture",2,"Qui a dessiné Hokuto no Ken ?","Tetsuo Hara",["Buronson","Masami Kurumada","Gô Nagai"],"Le scénario est de Buronson."]
+]},
+{"id":"ranma","name":"Ranma ½","k":"乱","c1":"#d7261e","c2":"#3b7dd8","p":"dots","qs":[
+["pouvoirs",1,"Que devient Ranma au contact de l'eau froide ?","Une fille",["Un panda","Un chat","Un cochon"],null],
+["pouvoirs",1,"Qu'est-ce qui rend à Ranma sa forme normale ?","L'eau chaude",["L'eau froide","Le soleil","Un baiser"],null],
+["perso",2,"En quel animal se transforme Genma, le père de Ranma ?","Un panda",["Un cochon","Un chat","Un canard"],null],
+["perso",2,"Qui est la fiancée imposée à Ranma ?","Akane Tendô",["Shampoo","Ukyô Kuonji","Nabiki Tendô"],null],
+["univers",2,"Où se trouvent les sources maudites de Jusenkyô ?","En Chine",["Au Japon","En Corée","En Mongolie"],null],
+["culture",1,"Qui a créé Ranma ½ ?","Rumiko Takahashi",["Naoko Takeuchi","Akira Toriyama","CLAMP"],null]
+]},
+{"id":"kgy","name":"Kaguya-sama: Love is War","k":"恋","c1":"#d7266e","c2":"#f2c230","p":"dots","qs":[
+["perso",1,"Qui est la vice-présidente du conseil des élèves ?","Kaguya Shinomiya",["Chika Fujiwara","Ai Hayasaka","Miko Iino"],null],
+["perso",1,"Qui est le président du conseil des élèves ?","Miyuki Shirogane",["Yû Ishigami","Tsubasa Tanuma","Kei Shirogane"],null],
+["histoire",1,"Quel est le principe de la guerre entre Kaguya et Miyuki ?","Faire avouer son amour à l'autre en premier",["Gagner l'élection","Avoir les meilleures notes","Faire exclure l'autre"],null],
+["perso",2,"Quelle secrétaire joyeuse sème le chaos dans leurs plans ?","Chika Fujiwara",["Ai Hayasaka","Miko Iino","Kobachi Osaragi"],null],
+["culture",2,"Quel studio a animé Kaguya-sama ?","A-1 Pictures",["Doga Kobo","Kyoto Animation","CloverWorks"],null]
+]},
+{"id":"apo","name":"Les Carnets de l'apothicaire","k":"薬","c1":"#2f8f6b","c2":"#e8d9a8","p":"waves","qs":[
+["perso",1,"Comment s'appelle l'apothicaire héroïne ?","Maomao",["Jinshi","Gyokuyou","Lihaku"],null],
+["univers",1,"Où Maomao travaille-t-elle au début ?","Au palais intérieur impérial",["Dans une auberge","Sur un navire","Dans un temple"],null],
+["perso",2,"Quel bel eunuque remarque les talents de Maomao ?","Jinshi",["Gaoshun","Lihaku","Rakan"],null],
+["histoire",2,"Quelle étrange habitude a Maomao ?","Tester des poisons sur elle-même",["Collectionner des sabres","Parler aux chats","Dormir le jour"],null],
+["culture",2,"Qui a écrit le roman Les Carnets de l'apothicaire ?","Natsu Hyûga",["Aka Akasaka","Reki Kawahara","Fuse"],null]
+]},
+{"id":"btr","name":"Bocchi the Rock!","k":"音","c1":"#ff8fb1","c2":"#3b3b3b","p":"stripes","qs":[
+["perso",1,"De quel instrument joue Hitori Gotô, dite Bocchi ?","De la guitare",["De la batterie","De la basse","Du clavier"],null],
+["univers",1,"Comment s'appelle le groupe de Bocchi ?","Kessoku Band",["B-Komachi","Ho-kago Tea Time","Togenashi Togeari"],null],
+["perso",2,"Quelle membre joue de la batterie dans le groupe ?","Nijika Ijichi",["Ryô Yamada","Ikuyo Kita","Seika Ijichi"],null],
+["perso",2,"Quel trait de caractère définit Bocchi ?","Une timidité extrême",["Une arrogance sans limite","Une hyperactivité","Une obsession pour la nourriture"],null],
+["culture",2,"Quel studio a animé Bocchi the Rock! ?","CloverWorks",["Kyoto Animation","A-1 Pictures","Doga Kobo"],null]
+]},
+{"id":"k8","name":"Kaiju No. 8","k":"獣","c1":"#2a6f5a","c2":"#f2c230","p":"grid","qs":[
+["perso",1,"Qui se transforme en Kaiju n°8 ?","Kafka Hibino",["Reno Ichikawa","Sôshirô Hoshina","Gen Narumi"],null],
+["perso",2,"Quelle capitaine est l'amie d'enfance de Kafka ?","Mina Ashiro",["Kikoru Shinomiya","Akari Minase","Konomi Okonogi"],null],
+["univers",2,"Quelle organisation combat les kaiju ?","Les Forces de défense",["Le CCG","L'Association des Hunters","La Sécurité publique"],null],
+["histoire",2,"Quel métier exerce Kafka au début ?","Nettoyeur de cadavres de kaiju",["Policier","Chauffeur de taxi","Professeur"],null],
+["culture",2,"Qui a créé Kaiju No. 8 ?","Naoya Matsumoto",["Tatsuki Fujimoto","Yukinobu Tatsu","Gege Akutami"],null]
 ]},
 {"id":"gen","name":"Culture anime","k":"文","c1":"#ff3b2f","c2":"#ffc23d","p":"dots","qs":[
 ["culture",1,"Que signifie le mot « shônen » ?","Jeune garçon",["Jeune fille","Jeune adulte","Combat"],"« Shôjo » veut dire jeune fille."],

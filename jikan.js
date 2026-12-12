@@ -14,10 +14,17 @@ window.Jikan = (() => {
     blk:"Blue Lock", bc:"Black Clover", ft:"Fairy Tail", dst:"Dr. Stone", vs:"Vinland Saga", mob:"Mob Psycho 100",
     sao:"Sword Art Online", rz:"Re:Zero - Starting Life in Another World", onk:"Oshi no Ko", ss:"Saint Seiya",
     ct:"Captain Tsubasa", dan:"Dandadan", shk:"Your Name", ygo:"Yu-Gi-Oh! Duel Monsters", dc:"Detective Conan",
-    ac:"Assassination Classroom", tr:"Tokyo Revengers", tpn:"The Promised Neverland", bk:"Berserk", gen:null
+    ac:"Assassination Classroom", tr:"Tokyo Revengers", tpn:"The Promised Neverland", bk:"Berserk",
+    gin:"Gintama", yyh:"Yu Yu Hakusho", iny:"Inuyasha", se:"Soul Eater", ff:"Fire Force", akira:"Akira",
+    gits:"Ghost in the Shell", ttgl:"Tengen Toppa Gurren Lagann", klk:"Kill la Kill", cpe:"Cyberpunk: Edgerunners",
+    mia:"Made in Abyss", kono:"KonoSuba: God's Blessing on This Wonderful World!", mt:"Mushoku Tensei: Jobless Reincarnation",
+    slime:"That Time I Got Reincarnated as a Slime", ovl:"Overlord", sd:"Slam Dunk", knb:"Kuroko's Basketball",
+    ylia:"Your Lie in April", veg:"Violet Evergarden", asv:"A Silent Voice", trg:"Trigun", rk:"Rurouni Kenshin",
+    ch:"City Hunter", hnk:"Fist of the North Star", ranma:"Ranma 1/2", kgy:"Kaguya-sama: Love Is War",
+    apo:"The Apothecary Diaries", btr:"Bocchi the Rock!", k8:"Kaiju No. 8", gen:null
   };
 
-  const KEY = "kotae.img.v3";
+  const KEY = "kotae.img.v4";
   let cache = {};
   try { cache = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(cache)); } catch (e) {} };
