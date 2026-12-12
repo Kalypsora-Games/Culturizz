@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kotae — le quiz anime</title>
-<meta name="claude:search" content="Kotae est un jeu de quiz sur l'anime et le manga : plus de 800 questions sur 74 anime, avec un défi quotidien, des séries de jours, des niveaux, des rangs, des succès et un taux de maîtrise par anime. On peut jouer sur tous les anime ou choisir les siens dans une bibliothèque, en mode classique, contre-la-montre, survie ou « qui suis-je ». Look sombre encre et vermillon, grand soleil levant, emblèmes colorés à kanji pour chaque anime et pétales qui tombent. Proche d'un jeu de trivia quotidien type Wordle ou d'une appli de quiz.">
+<meta name="claude:search" content="Kotae est un jeu de quiz sur l'anime et le manga : plus de 3 700 questions sur 74 anime, avec un défi quotidien, des séries de jours, des niveaux, des rangs, des succès et un taux de maîtrise par anime. On peut jouer sur tous les anime ou choisir les siens dans une bibliothèque, en mode classique, contre-la-montre, survie ou « qui suis-je ». Look sombre encre et vermillon, grand soleil levant, emblèmes colorés à kanji pour chaque anime et pétales qui tombent. Proche d'un jeu de trivia quotidien type Wordle ou d'une appli de quiz.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -246,7 +246,7 @@ footer button{text-decoration:underline;color:var(--mute);min-height:44px}
     <p class="sub" id="b-count"></p>
     <div class="badges" id="badges"></div>
   </div></div>
-  <footer><div class="wrap">Kotae · questions de culture anime et manga écrites pour ce jeu ; affiches et personnages chargés depuis Kitsu, AniList ou MyAnimeList (via Jikan) ; ces visuels appartiennent à leurs ayants droit. Ta progression est enregistrée dans ce navigateur. <button id="reset">Réinitialiser ma progression</button></div></footer>
+  <footer><div class="wrap">Kotae · questions de culture anime et manga écrites pour ce jeu ; affiches et personnages chargés depuis Kitsu, AniList ou MyAnimeList (via Jikan) ; ces visuels appartiennent à leurs ayants droit. Ta progression est enregistrée dans ce navigateur. <button id="reports">Mes signalements</button> · <button id="reset">Réinitialiser ma progression</button></div></footer>
 </section>
 
 <!-- ============ JEU ============ -->
@@ -298,8 +298,9 @@ footer button{text-decoration:underline;color:var(--mute);min-height:44px}
 .fb .v{font-family:var(--disp);font-size:22px}.fb.good .v{color:var(--ok)}.fb.bad .v{color:var(--bad)}
 .fb img{flex:none;width:64px;height:88px;object-fit:cover;border-radius:10px;animation:pop .4s}
 .fb p{margin:2px 0 0;color:var(--mute);font-size:15px}
-.fb .nx{margin-left:auto;flex:none;background:var(--ink);color:var(--bg);font-family:var(--disp);padding:12px 20px;border-radius:12px;min-height:48px}
-@media(max-width:600px){.fb{flex-wrap:wrap}.fb .nx{width:100%}}
+.fbx{margin-left:auto;flex:none;display:flex;flex-direction:column;align-items:stretch;gap:6px}.fb .rp{color:var(--mute);font-size:13px;text-decoration:underline;min-height:32px;padding:0 4px}.fb .rp:hover{color:var(--ink)}.fb .rp[disabled]{text-decoration:none;opacity:.7}.reps{max-height:46vh;overflow:auto;margin:12px 0;display:grid;gap:8px}.reps div{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px}.reps small{color:var(--mute)}
+.fb .nx{flex:none;background:var(--ink);color:var(--bg);font-family:var(--disp);padding:12px 20px;border-radius:12px;min-height:48px}
+@media(max-width:600px){.fb{flex-wrap:wrap}.fbx,.fb .nx{width:100%}}
 .plus{position:fixed;font-family:var(--disp);font-size:28px;color:var(--gold);pointer-events:none;z-index:50;animation:rise 1s forwards}
 @keyframes rise{to{transform:translateY(-70px);opacity:0}}
 .flash{position:fixed;inset:0;pointer-events:none;z-index:40;opacity:0}
@@ -326,7 +327,7 @@ footer button{text-decoration:underline;color:var(--mute);min-height:44px}
       <button class="joker" id="j-skip"><b>&raquo;</b> Passer</button>
       <div class="combo" id="g-combo"></div>
     </div>
-    <div class="fb" id="g-fb"><img id="fb-img" alt="" hidden><div><div class="v" id="fb-v"></div><p id="fb-p"></p></div><button class="nx" id="fb-next">Suivant</button></div>
+    <div class="fb" id="g-fb"><img id="fb-img" alt="" hidden><div><div class="v" id="fb-v"></div><p id="fb-p"></p></div><div class="fbx"><button class="nx" id="fb-next">Suivant</button><button class="rp" id="fb-rep" type="button">Signaler une erreur</button></div></div>
   </div>
 </section>
 <div class="flash" id="flash"></div>
@@ -422,7 +423,7 @@ const BADGES=[
 
 /* ---------------- ÉTAT ---------------- */
 const KEY="kotae.v1";
-const def=()=>({xp:0,streak:0,bestStreak:0,lastDaily:null,days:{},seen:{},ok:{},anis:{},sel:[],badges:{},sound:true,stats:{played:0,correct:0,answered:0,bestCombo:0,bestSurvie:0,bestChrono:0,perfect:0,cats:{}}});
+const def=()=>({xp:0,streak:0,bestStreak:0,lastDaily:null,days:{},seen:{},ok:{},anis:{},sel:[],badges:{},last:{},miss:{},rep:{},sound:true,stats:{played:0,correct:0,answered:0,bestCombo:0,bestSurvie:0,bestChrono:0,perfect:0,cats:{}}});
 let S=def();
 try{const r=JSON.parse(localStorage.getItem(KEY));if(r)S=Object.assign(def(),r,{stats:Object.assign(def().stats,r.stats||{})})}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
@@ -529,12 +530,69 @@ function toggleSel(id){const i=S.sel.indexOf(id);if(i>=0)S.sel.splice(i,1);else 
 /* ---------------- JEU ---------------- */
 let G=null,timer=null;
 function show(id){document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("on",s.id==id));window.scrollTo(0,0)}
-function pick(pool,n){return shuffle(pool).sort((a,b)=>(S.seen[a.id]||0)-(S.seen[b.id]||0)).slice(0,n)}
+/* Sélection intelligente des questions :
+   - les questions jamais vues passent en priorité, les déjà vues reviennent de moins en moins souvent ;
+   - une question vue aujourd'hui ne revient presque pas ; une question ratée revient après un jour ou plus ;
+   - les grands anime sont un peu plus fréquents dans les quiz généraux ;
+   - un seul passage par anime quand c'est possible, jamais deux fois de suite la même catégorie ;
+   - courbe de difficulté facile → moyen → difficile, ajustée au niveau du joueur ;
+   - les questions signalées par le joueur sont écartées. */
+const today=()=>Math.floor(Date.now()/864e5);
+const RANKI={};
+function weight(q,general){
+  const n=S.seen[q.id]||0,last=S.last[q.id],ago=last==null?99:today()-last;
+  let w=n?1/(1+n):3;
+  if(ago<1)w*=.05;else if(ago<3)w*=.4;
+  if(S.miss[q.id])w*=ago>=1?3:.3;
+  if(general){const r=RANKI[q.anime]??99;w*=r<15?1.35:r<40?1:.8}
+  return w;
+}
+const usable=pool=>{const p=pool.filter(q=>!S.rep[q.id]);return p.length?p:pool};
+function wOrder(arr,general){return arr.map(q=>[Math.pow(Math.random(),1/weight(q,general)),q]).sort((a,b)=>b[0]-a[0]).map(x=>x[1])}
+function curve(n){
+  const acc=S.stats.answered>=30?S.stats.correct/S.stats.answered:.65;
+  let e=Math.round(n*.3),h=Math.round(n*.3);
+  if(acc>.82){e--;h++}else if(acc<.5){e++;h--}
+  e=Math.max(1,e);h=Math.max(1,h);
+  return[...Array(e).fill(1),...Array(Math.max(0,n-e-h)).fill(2),...Array(h).fill(3)];
+}
+function pick(pool,n){
+  pool=usable(pool);
+  const general=new Set(pool.map(q=>q.anime)).size>12;
+  const nAni=new Set(pool.map(q=>q.anime)).size,cap=Math.max(1,Math.ceil(n/nAni));
+  const order=wOrder(pool,general),out=[],per={},used=new Set();
+  for(const d of curve(Math.min(n,pool.length))){
+    const prev=out[out.length-1];
+    const tests=[
+      q=>q.d==d&&(per[q.anime]||0)<cap&&(!prev||q.cat!=prev.cat),
+      q=>q.d==d&&(per[q.anime]||0)<cap,
+      q=>Math.abs(q.d-d)<=1&&(per[q.anime]||0)<cap&&(!prev||q.cat!=prev.cat),
+      q=>(per[q.anime]||0)<cap,
+      ()=>true];
+    let got=null;
+    for(const t of tests){got=order.find(q=>!used.has(q)&&t(q));if(got)break}
+    if(!got)break;
+    used.add(got);out.push(got);per[got.anime]=(per[got.anime]||0)+1;
+  }
+  return out;
+}
+/* Ordre d'une longue série (survie, chrono) : pondéré, sans répéter l'anime ou la catégorie précédente. */
+function spread(arr,general){
+  const rest=wOrder(arr,general),out=[];
+  while(rest.length){
+    const p=out[out.length-1],k=Math.max(0,rest.findIndex(q=>!p||(q.anime!=p.anime&&q.cat!=p.cat)));
+    out.push(rest.splice(k<0?0:k,1)[0]);
+  }
+  return out;
+}
 function dailySet(){
-  const r=rng("kotae2-"+dkey());
-  const by=d=>shuffle(Q.filter(q=>q.d==d),r);
+  /* Le même pour tout le monde : tirage déterministe, grands anime un peu favorisés,
+     un anime différent par question, catégories variées, facile → difficile. */
+  const r=rng("kotae3-"+dkey());
+  const pw=q=>{const k=RANKI[q.anime]??99;return k<15?1.6:k<40?1:.7};
+  const by=d=>Q.filter(q=>q.d==d).map(q=>[Math.pow(r(),1/pw(q)),q]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
   const out=[],used=new Set();
-  const take=(arr,n)=>{for(const q of arr){if(n<=0)break;if(used.has(q.anime))continue;used.add(q.anime);out.push(q);n--}};
+  const take=(arr,n)=>{for(let pass=0;pass<2&&n>0;pass++)for(const q of arr){if(n<=0)break;if(used.has(q.anime)||out.includes(q))continue;const p=out[out.length-1];if(pass==0&&p&&p.cat==q.cat)continue;used.add(q.anime);out.push(q);n--}};
   take(by(1),4);take(by(2),4);take(by(3),2);
   return out;
 }
@@ -549,8 +607,11 @@ function start(mode,only){
   let qs;
   if(mode=="daily")qs=dailySet();
   else if(mode=="classic"||mode=="devine")qs=pick(pool,10);
-  else if(mode=="survie")qs=[1,2,3].flatMap(d=>shuffle(pool.filter(q=>q.d==d)));
-  else qs=shuffle(pool);
+  else{
+    const gen=!ids.length,up=usable(pool);
+    if(mode=="survie")qs=[1,2,3].flatMap(d=>spread(up.filter(q=>q.d==d),gen));
+    else qs=spread(up.filter(q=>q.d<3),gen).concat(spread(up.filter(q=>q.d==3),gen));
+  }
   $("modal").classList.remove("on");
   G={mode,qs,pool,i:0,score:0,combo:0,maxCombo:0,correct:0,lives:3,res:[],jk:{half:1,time:1,skip:1},left:mode=="chrono"?60:20,locked:false,only:only||null};
   $("j-time").style.display=mode=="chrono"?"none":"";
@@ -567,7 +628,7 @@ function drawTrack(){
 }
 function next(first){
   if(!first)G.i++;
-  if(G.i>=G.qs.length){if(G.mode=="survie"||G.mode=="chrono")G.qs=G.qs.concat(shuffle(G.pool));else return end()}
+  if(G.i>=G.qs.length){if(G.mode=="survie"||G.mode=="chrono")G.qs=G.qs.concat(spread(usable(G.pool),false));else return end()}
   const q=G.qs[G.i],a=AN[q.anime];G.cur=q;G.locked=false;
   G.opts=shuffle([q.a,...q.w]);
   $("g-emb").innerHTML=emb(a);paint($("g-emb").firstChild);$("fb-img").hidden=true;
@@ -575,7 +636,7 @@ function next(first){
   $("g-diff").innerHTML=[1,2,3].map(d=>`<i class="${d<=q.d?"on":""}"></i>`).join("");
   $("g-q").textContent=q.q;
   $("g-ans").innerHTML=G.opts.map((o,i)=>`<button class="ans" data-i="${i}"><span class="n">${i+1}</span><span>${esc(o)}</span></button>`).join("");
-  $("g-fb").classList.remove("on");
+  $("g-fb").classList.remove("on");const rb=$("fb-rep");rb.disabled=!!S.rep[q.id];rb.textContent=S.rep[q.id]?"Question signalée":"Signaler une erreur";
   ["half","time","skip"].forEach(j=>$("j-"+j).disabled=!G.jk[j]);
   drawTrack();
   if(G.mode!="chrono"){G.left=20;runTimer()}
@@ -596,7 +657,7 @@ function answer(i,el){
   if(G.locked)return;G.locked=true;
   if(G.mode!="chrono")clearInterval(timer);
   const q=G.cur,ok=i>=0&&G.opts[i]==q.a;
-  S.seen[q.id]=(S.seen[q.id]||0)+1;S.stats.cats[q.cat]=1;S.stats.answered++;S.anis[q.anime]=1;
+  S.seen[q.id]=(S.seen[q.id]||0)+1;S.last[q.id]=today();if(ok)delete S.miss[q.id];else S.miss[q.id]=1;S.stats.cats[q.cat]=1;S.stats.answered++;S.anis[q.anime]=1;
   const btns=[...document.querySelectorAll(".ans")];
   btns.forEach((b,j)=>{b.disabled=true;if(G.opts[j]==q.a)b.classList.add("ok")});
   if(ok){
@@ -625,9 +686,29 @@ function answer(i,el){
 }
 $("g-ans").onclick=e=>{const b=e.target.closest(".ans");if(b)answer(+b.dataset.i,b)};
 $("fb-next").onclick=()=>{sfx.click();if(G.mode=="survie"&&G.lives<=0)return end();next()};
+const REASONS={rep:"La bonne réponse est fausse",amb:"Plusieurs réponses sont possibles",txt:"Faute ou formulation confuse",autre:"Autre problème"};
+$("fb-rep").onclick=()=>{
+  const q=G&&G.cur;if(!q||S.rep[q.id])return;sfx.click();
+  modal(`<h3>Signaler cette question</h3><p style="color:var(--mute)">« ${esc(q.q)} »<br>Elle ne te sera plus proposée. Quel est le problème ?</p><div class="row2" style="flex-direction:column;align-items:stretch">${Object.entries(REASONS).map(([k,v])=>`<button class="btn2" data-x="r:${k}" style="justify-content:center;text-align:center">${v}</button>`).join("")}<button class="link" data-x="no">Annuler</button></div>`,x=>{
+    if(!x.startsWith("r:"))return;
+    S.rep[q.id]={d:dkey(),r:x.slice(2)};save();
+    const rb=$("fb-rep");rb.disabled=true;rb.textContent="Question signalée";
+    toast("報","Merci ! Retrouve tes signalements en bas de page.");
+  },true);
+};
+const QI={};
+function openReports(){
+  const ids=Object.keys(S.rep).filter(id=>QI[id]);
+  const txt=ids.map(id=>{const q=QI[id];return`[${id}] ${AN[q.anime].name} — ${q.q} (réponse : ${q.a}) → ${REASONS[S.rep[id].r]||"?"}`}).join("\n");
+  modal(`<h3>Mes signalements</h3>${ids.length?`<p style="color:var(--mute)">Ces questions sont retirées de tes parties. Copie la liste pour l'envoyer à l'équipe du jeu.</p><div class="reps">${ids.map(id=>{const q=QI[id];return`<div><small>${esc(AN[q.anime].name)} · ${esc(REASONS[S.rep[id].r]||"")}</small><br>${esc(q.q)} <small>(${esc(q.a)})</small></div>`}).join("")}</div><div class="row2"><button class="btn2" data-x="clear">Tout rétablir</button><button class="cta" data-x="copy" style="font-size:16px;padding:12px 20px">Copier la liste</button></div>`:`<p style="color:var(--mute)">Aucun signalement pour l'instant. Pendant une partie, utilise « Signaler une erreur » sous la réponse.</p><div class="row2"><button class="cta" data-x="no" style="font-size:16px;padding:12px 20px">Fermer</button></div>`}`,x=>{
+    if(x=="copy"){const done=()=>toast("写","Liste copiée");(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(done,()=>{const t=document.createElement("textarea");t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand("copy");done()}catch(e){}t.remove()})}
+    if(x=="clear"){S.rep={};save();toast("戻","Questions rétablies")}
+  },true);
+}
+$("reports").onclick=openReports;
 $("j-half").onclick=()=>{if(G.locked||!G.jk.half)return;G.jk.half=0;$("j-half").disabled=true;sfx.click();shuffle([...document.querySelectorAll(".ans")].filter((b,j)=>G.opts[j]!=G.cur.a)).slice(0,2).forEach(b=>b.classList.add("gone"))};
 $("j-time").onclick=()=>{if(G.locked||!G.jk.time)return;G.jk.time=0;$("j-time").disabled=true;sfx.click();G.left+=10;drawTime()};
-$("j-skip").onclick=()=>{if(G.locked||!G.jk.skip)return;G.jk.skip=0;sfx.click();if(G.mode=="chrono"){next();return}clearInterval(timer);const alt=shuffle(G.pool.filter(q=>!G.qs.includes(q)))[0];if(alt){G.qs.splice(G.i,1,alt);next(true)}else{G.qs.splice(G.i,1);G.i--;next()}};
+$("j-skip").onclick=()=>{if(G.locked||!G.jk.skip)return;G.jk.skip=0;sfx.click();if(G.mode=="chrono"){next();return}clearInterval(timer);const alt=wOrder(usable(G.pool).filter(q=>!G.qs.includes(q)),false)[0];if(alt){G.qs.splice(G.i,1,alt);next(true)}else{G.qs.splice(G.i,1);G.i--;next()}};
 $("g-quit").onclick=()=>modal(`<h3>Quitter la partie ?</h3><p>Ta progression dans cette partie sera perdue${G.mode=="daily"?", mais tu pourras relancer le défi du jour":""}.</p><div class="row2"><button class="btn2" data-x="no">Continuer</button><button class="cta" data-x="yes" style="font-size:16px;padding:12px 20px">Quitter</button></div>`,x=>{if(x=="yes"){clearInterval(timer);G=null;renderHome();show("s-home")}});
 document.addEventListener("keydown",e=>{
   if(e.key=="Escape"&&$("modal").classList.contains("on")&&$("m-box").dataset.c){$("modal").classList.remove("on");return}
@@ -715,6 +796,7 @@ renderHeader();drawSnd();setInterval(tickNext,1000);
 fetch("questions.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(data=>{
   AL=data.map(a=>{const x={id:a.id,name:a.name,k:a.k,c1:a.c1,c2:a.c2,p:a.p};x.q=a.qs.map((q,i)=>({id:a.id+"-"+i,anime:a.id,cat:q[0],d:q[1],q:q[2],a:q[3],w:q[4],n:q[5]}));return x});
   AL.forEach(a=>AN[a.id]=a);Q=AL.flatMap(a=>a.q);
+  AL.forEach((a,i)=>RANKI[a.id]=i);Q.forEach(q=>QI[q.id]=q);
   $("c-q").textContent=Q.length;$("c-a").textContent=AL.filter(a=>a.id!="gen").length;
   const pos=[[2,4],[76,2],[80,74],[0,72]];
   $("orbits").innerHTML=shuffle(AL.filter(a=>a.id!="gen")).slice(0,4).map((a,i)=>`<div class="emb orbit ${esc(a.p)}" data-a="${esc(a.id)}" style="--c1:${esc(a.c1)};--c2:${esc(a.c2)};left:${pos[i][0]}%;top:${pos[i][1]}%;animation-delay:-${i*1.4}s"><span class="kj">${esc(a.k)}</span></div>`).join("");
